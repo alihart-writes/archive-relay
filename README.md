@@ -3,14 +3,14 @@
 ## Publish the website
 1. Sign into GitHub as alihart-writes.
 2. Create a public repository named archive-relay (or open your existing repo of that name).
-3. Extract this website ZIP. Upload its contents, including the config and downloads folders, directly into the repository root. Do not upload the ZIP itself as the website.
+3. Extract this website ZIP. Upload all seven individual files directly into the repository root. Do not upload the ZIP itself as the website.
 4. Commit to main.
 5. In Settings > Pages, select Deploy from a branch, main, / (root), and Save.
 6. Once the deployment completes, visit https://alihart-writes.github.io/archive-relay/ .
-7. The website includes the native Roku installer ZIP under downloads/ and a setup guide.
+7. The website includes the native Roku installer ZIP at the repository root and a setup guide. No folders need to be uploaded.
 
 ## Updating channels
-Edit config/settings.json in GitHub. The browser and Roku use the same categories. Roku refreshes remote configuration on launch or Star; it falls back to its bundled configuration if unavailable. If using another account/repo, edit the Roku ZIP's config/settings.json remoteConfigUrl and rebuild the installer.
+Edit settings.json in GitHub. The browser and Roku use the same categories. Roku refreshes remote configuration on launch or Star; it falls back to its bundled configuration if unavailable. If using another account/repo, edit the Roku ZIP's config/settings.json remoteConfigUrl and rebuild the installer.
 
 ## Operating modes
 - Discovery: search each Internet Archive collection, license-filter returned metadata and request a listed MP4.

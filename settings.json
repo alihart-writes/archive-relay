@@ -1,0 +1,26 @@
+{
+  "scheduleUrl": "",
+  "channels": [
+    {
+      "name": "Educational films",
+      "query": "collection:prelinger AND mediatype:movies"
+    },
+    {
+      "name": "Silent cinema",
+      "query": "collection:feature_films AND mediatype:movies AND year:[1890 TO 1929]"
+    },
+    {
+      "name": "Government film",
+      "query": "collection:usgovfilms AND mediatype:movies"
+    },
+    {
+      "name": "Animation",
+      "query": "collection:animationandcartoons AND mediatype:movies AND year:[1900 TO 1929]"
+    },
+    {
+      "name": "Historical footage",
+      "query": "collection:prelinger AND mediatype:movies AND year:[1900 TO 1940]"
+    }
+  ],
+  "remoteConfigUrl": "https://alihart-writes.github.io/archive-relay/settings.json"
+}

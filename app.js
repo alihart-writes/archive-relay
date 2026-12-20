@@ -95,7 +95,7 @@ $('refresh').onclick=()=>init(state.index);
 async function init(index=0){
   const token=++state.request;
   try{
-    const config=await json('config/settings.json');if(token!==state.request)return;
+    const config=await json('settings.json');if(token!==state.request)return;
     state.live=false;state.channels=(Array.isArray(config.channels)?config.channels:[]).filter(c=>type(c.name)&&type(c.query));
     if(https(config.scheduleUrl)){
       try{const feed=validSchedule(await json(config.scheduleUrl));if(token!==state.request)return;if(feed.length){state.channels=feed;state.live=true;}else notice('Schedule unavailable. Showing discovery channels.');}
@@ -104,7 +104,7 @@ async function init(index=0){
     $('mode').textContent=state.live?'LIVE SCHEDULE · CONFIGURED PROVIDER':'INDEPENDENT ARCHIVE DISCOVERY';
     if(!state.channels.length)throw new Error('No channels configured.');
     selectChannel(Math.min(index,state.channels.length-1));
-  }catch(e){if(token!==state.request)return;$('count').textContent='Cannot load channels';notice('Check that config/settings.json was uploaded with the website.');}
+  }catch(e){if(token!==state.request)return;$('count').textContent='Cannot load channels';notice('Check that settings.json was uploaded with the website.');}
 }
 setInterval(()=>{
   if(state.playing&&now()>=state.playing.end){$('video').pause();state.playing=null;notice('This broadcast slot has ended. Refresh for the next program.');}
