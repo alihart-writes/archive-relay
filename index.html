@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12282d"><title>Archive Relay — Open moving-image archives</title>
+<meta name="description" content="Explore archival films and watch right from the browser or Roku.">
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="./"><span class="mark" aria-hidden="true">▶</span> ARCHIVE RELAY</a><nav><a href="#explore">Explore</a><a href="#roku">Roku</a></nav></header>
+<main>
+<section class="intro"><p class="eyebrow" id="mode">INDEPENDENT ARCHIVE DISCOVERY</p><h1>History, in motion.</h1><p>Watch moving images from the Internet Archive, from silent cinema to historical footage.</p></section>
+<section id="explore" class="workspace" aria-label="Browse and watch archive films">
+<aside><h2>Channels</h2><div id="channels" class="channels" aria-label="Channels"></div><div class="sidefoot"><span class="dot"></span> Internet Archive collection discovery</div></aside>
+<div class="content">
+<div class="player" id="player"><video id="video" controls playsinline preload="metadata" hidden></video><div id="placeholder"><span class="playicon" aria-hidden="true">▶</span><h2>Choose a program</h2><p>Films play directly from their source.</p></div></div>
+<div class="now"><div><h2 id="playing">Archive Relay</h2><p id="details">Select a film to begin watching.</p></div><a id="source" hidden target="_blank" rel="noopener noreferrer">View original ↗</a></div>
+<div class="browse-head"><div><h2 id="channel-title">Programs</h2><p id="count" role="status" aria-live="polite">Loading channels…</p></div><div class="controls"><label class="sr-only" for="search">Filter programs</label><input id="search" type="search" placeholder="Filter programs"><button id="refresh" type="button" title="Refresh programs" aria-label="Refresh programs">↻</button></div></div>
+<div id="programs" class="programs"></div>
+<div id="notice" role="status"></div>
+</div></section>
+<section id="roku" class="roku"><div><p class="eyebrow">WATCH ON TELEVISION</p><h2>Archive Relay for Roku</h2><p>The native Roku companion uses the same channel definitions. This experimental developer-mode app is independently maintained and not available in the Roku Channel Store.</p><a class="secondary" href="setup.html">Installation and configuration</a></div><a class="primary" href="downloads/Archive_Relay_Roku_v0.2.zip" download>Download Roku app <span aria-hidden="true">↓</span></a></section>
+</main><footer><div>Archive Relay · Independent project</div><div>Media sourced from <a href="https://archive.org/" target="_blank" rel="noopener noreferrer">Internet Archive</a>. License metadata is supplied by uploaders; verify rights independently.</div></footer>
+</body></html>
