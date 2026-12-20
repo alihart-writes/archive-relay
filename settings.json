@@ -3,24 +3,1563 @@
   "channels": [
     {
       "name": "Educational films",
-      "query": "collection:prelinger AND mediatype:movies"
+      "query": "mediatype:movies AND (collection:prelinger OR subject:\"educational films\" OR subject:\"instructional films\")",
+      "featured": [
+        {
+          "identifier": "DuckandC1951",
+          "title": "Duck and Cover",
+          "year": 1951,
+          "evidence": "https://findanyfootage.com/films/duck-and-cover-1951",
+          "rightsNote": "Public domain reported by source",
+          "seed": true,
+          "mediaUrl": "https://archive.org/download/DuckandC1951/DuckandC1951.ia.mp4"
+        },
+        {
+          "identifier": "OurCommu1952",
+          "title": "Our Community",
+          "year": 1952,
+          "evidence": "https://findanyfootage.com/films/our-community-1952",
+          "rightsNote": "Public domain reported by source",
+          "seed": true,
+          "mediaUrl": "https://archive.org/download/OurCommu1952/OurCommu1952.mp4"
+        },
+        {
+          "identifier": "our_bill_of_rights",
+          "title": "Our Bill of Rights",
+          "year": 1940,
+          "evidence": "https://findanyfootage.com/films/our-bill-of-rights-1940",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "Financin1935",
+          "title": "Financing the American Family",
+          "year": 1935,
+          "evidence": "https://findanyfootage.com/films/financing-the-american-family-1935",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "Nationat1951",
+          "title": "The Nation at Your Fingertips",
+          "year": 1951,
+          "evidence": "https://findanyfootage.com/films/the-nation-at-your-fingertips-1951",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "Adventur1948",
+          "title": "The Adventures of Junior Raindrop",
+          "year": 1948,
+          "evidence": "https://findanyfootage.com/films/the-adventures-of-junior-raindrop-1948",
+          "rightsNote": "Public domain reported by source",
+          "seed": true,
+          "mediaUrl": "https://archive.org/download/Adventur1948/Adventur1948.mp4"
+        },
+        {
+          "identifier": "Developm1920",
+          "title": "Development of a Salamander",
+          "year": 1920,
+          "evidence": "https://findanyfootage.com/films/development-of-a-salamander-1920",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Heavenly1920",
+          "title": "Heavenly Bodies",
+          "year": 1920,
+          "evidence": "https://findanyfootage.com/films/heavenly-bodies-1920",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "0966_Thrift",
+          "title": "Thrift: A Film Lesson in Citizenship",
+          "year": 1921,
+          "evidence": "https://findanyfootage.com/films/thrift-a-film-lesson-in-citizenship-1921",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "6217_What_Happened_to_Emile_Cooperation_Obedience_A_Film_Lesson_in_01_47_36_27",
+          "title": "What Happened to Emile (Cooperation & Obedience): A Film Lesson in Citizenship",
+          "year": 1921,
+          "evidence": "https://findanyfootage.com/films/what-happened-to-emile-cooperation-obedience-a-film-lesson-in-citizenship-1921",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "0922_Structure_of_the_Earth_Volcanoes_The_00_17_03_19",
+          "title": "The Structure of the Earth: Volcanoes",
+          "year": 1923,
+          "evidence": "https://findanyfootage.com/films/the-structure-of-the-earth-volcanoes-1923",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "0779_How_the_Fires_of_Our_Body_Are_Fed_A_Study_of_the_Human_Digestiv_09_00_36_00",
+          "title": "How the Fires of Our Body Are Fed: A Study of the Human Digestive Process",
+          "year": 1926,
+          "evidence": "https://findanyfootage.com/films/how-the-fires-of-our-body-are-fed-a-study-of-the-human-digestive-process-1926",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "Communic1927",
+          "title": "Communication: A Film Lesson in General Science / Development of Communication",
+          "year": 1927,
+          "evidence": "https://findanyfootage.com/films/communication-a-film-lesson-in-general-science-development-of-communication-1927",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "6174_Furry_Creatures_A_Film_Lesson_in_Nature_Study_21_50_21_20",
+          "title": "Furry Creatures: A Film Lesson in \"Nature Study\"",
+          "year": 1927,
+          "evidence": "https://findanyfootage.com/films/furry-creatures-a-film-lesson-in-nature-study-1927",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "HowtoUse1927",
+          "title": "How to Use the Dial Phone",
+          "year": 1927,
+          "evidence": "https://findanyfootage.com/films/how-to-use-the-dial-phone-1927",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Dayatthe1928",
+          "title": "A Day at the River: A Film Lesson in Nature Study",
+          "year": 1928,
+          "evidence": "https://findanyfootage.com/films/a-day-at-the-river-a-film-lesson-in-nature-study-1928",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "6001_Armies_of_Health_and_Disease_A_Film_Lesson_in_Health_and_Hygien_02_13_14_20",
+          "title": "Armies of Health and Disease: A Film Lesson in Health and Hygiene",
+          "year": 1928,
+          "evidence": "https://findanyfootage.com/films/armies-of-health-and-disease-a-film-lesson-in-health-and-hygiene-1928",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "0928_Disease_Carriers_A_Film_Lesson_in_Health_and_Hygiene_15_10_32_26",
+          "title": "Disease Carriers: A Film Lesson in \"Health and Hygiene\"",
+          "year": 1928,
+          "evidence": "https://findanyfootage.com/films/disease-carriers-a-film-lesson-in-health-and-hygiene-1928",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "0938Food1928",
+          "title": "Food",
+          "year": 1928,
+          "evidence": "https://findanyfootage.com/films/food-1928",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "GeneralH1928",
+          "title": "General Health Habits",
+          "year": 1928,
+          "evidence": "https://findanyfootage.com/films/general-health-habits-1928",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "6109_Growing_Things_A_Film_Lesson_in_Nature_Study_01_00_43_01",
+          "title": "Growing Things: A Film Lesson in \"Nature Study\"",
+          "year": 1928,
+          "evidence": "https://findanyfootage.com/films/growing-things-a-film-lesson-in-nature-study-1928",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "6075_Preparing_for_a_Garden_A_Film_Lesson_in_Nature_Study_Part_1_01_17_33_24",
+          "title": "Preparing for a Garden: A Film Lesson in Nature Study, Part 1",
+          "year": 1928,
+          "evidence": "https://findanyfootage.com/films/preparing-for-a-garden-a-film-lesson-in-nature-study-part-1-1928",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "0975_Teeth_A_Film_Lesson_in_Health_and_Hygiene_01_40_26_10",
+          "title": "Teeth: A Film Lesson in Health and Hygiene",
+          "year": 1928,
+          "evidence": "https://findanyfootage.com/films/teeth-a-film-lesson-in-health-and-hygiene-1928",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "6116_Journalist_A_Film_Lesson_in_Vocational_Guidance_The_01_00_42_28",
+          "title": "The Journalist: A Film Lesson in \"Vocational Guidance\"",
+          "year": 1928,
+          "evidence": "https://findanyfootage.com/films/the-journalist-a-film-lesson-in-vocational-guidance-1928",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "6090_Sky_A_Film_Lesson_in_Nature_Study_The_01_35_14_18",
+          "title": "The Sky: A Film Lesson in \"Nature Study\"",
+          "year": 1928,
+          "evidence": "https://findanyfootage.com/films/the-sky-a-film-lesson-in-nature-study-1928",
+          "rightsNote": "Public domain in the US by age (1930 or earlier)",
+          "seed": true
+        },
+        {
+          "identifier": "SoundWavesAn",
+          "title": "Sound Waves And Their Sources",
+          "year": 1933,
+          "evidence": "https://findanyfootage.com/films/sound-waves-and-their-sources-1933",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "facts_on_friction",
+          "title": "Facts on Friction",
+          "year": 1934,
+          "evidence": "https://findanyfootage.com/films/facts-on-friction-1934",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "AboutBan1935",
+          "title": "About Bananas",
+          "year": 1935,
+          "evidence": "https://findanyfootage.com/films/about-bananas-1935",
+          "rightsNote": "Public domain",
+          "seed": true
+        }
+      ]
     },
     {
       "name": "Silent cinema",
-      "query": "collection:feature_films AND mediatype:movies AND year:[1890 TO 1929]"
+      "query": "mediatype:movies AND (collection:silent_films OR (collection:feature_films AND year:[1890 TO 1929]) OR subject:\"silent films\" OR subject:\"silent film\")",
+      "featured": [
+        {
+          "identifier": "0053_Great_Train_Robbery_The",
+          "title": "The Great Train Robbery",
+          "year": 1903,
+          "evidence": "https://findanyfootage.com/films/the-great-train-robbery-1903-2",
+          "rightsNote": "Underlying film public domain in US by age; use archive player",
+          "seed": true
+        },
+        {
+          "identifier": "0975_Heart_of_a_Hero_The_01_51_21_28",
+          "title": "The Heart of a Hero",
+          "year": 1916,
+          "evidence": "https://findanyfootage.com/films/the-heart-of-a-hero-1916",
+          "rightsNote": "Underlying film public domain in US by age; use archive player",
+          "seed": true
+        },
+        {
+          "identifier": "lost_world",
+          "title": "The Lost World",
+          "year": 1925,
+          "evidence": "https://publicdomainreview.org/collection/the-lost-world-1925",
+          "rightsNote": "Underlying film public domain in US; digital-copy rights unclear; use archive player",
+          "seed": true
+        },
+        {
+          "identifier": "Gertie",
+          "title": "Gertie the Dinosaur",
+          "year": 1914,
+          "evidence": "https://publicdomainreview.org/collection/gertie-the-dinosaur-1914",
+          "rightsNote": "Underlying film public domain; digital-copy rights unclear; use archive player",
+          "seed": true
+        },
+        {
+          "identifier": "TripDown1905",
+          "title": "A Trip Down Market Street",
+          "year": 1906,
+          "evidence": "https://findanyfootage.com/films/a-trip-down-market-street-before-the-fire-1906",
+          "rightsNote": "Public domain reported by source",
+          "seed": true,
+          "mediaUrl": "https://archive.org/download/TripDown1905/TripDown1905.mp4"
+        },
+        {
+          "identifier": "silent-number-please",
+          "title": "Number, Please?",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/silent-number-please/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-casey-at-the-bat",
+          "title": "Casey at the Bat",
+          "year": 1922,
+          "evidence": "https://archivewatch.org/item/silent-casey-at-the-bat/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "Why_Change_Your_Wife",
+          "title": "Why Change Your Wife?",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/Why_Change_Your_Wife/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-das-schweigen-am-starnbergersee",
+          "title": "Das Schweigen am Starnbergersee",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/silent-das-schweigen-am-starnbergersee/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-the-garage",
+          "title": "The Garage",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/silent-the-garage/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-get-out-and-get-under",
+          "title": "Get Out and Get Under",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/silent-get-out-and-get-under/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-the-blot",
+          "title": "The Blot",
+          "year": 1921,
+          "evidence": "https://archivewatch.org/item/silent-the-blot/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "tumbleweeds-1925",
+          "title": "Tumbleweeds",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/tumbleweeds-1925/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-the-movies",
+          "title": "The Movies",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/silent-the-movies/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "Heading_Home",
+          "title": "Headin' Home",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/Heading_Home/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-the-daughter-of-dawn",
+          "title": "The Daughter of Dawn",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/silent-the-daughter-of-dawn/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-i-do",
+          "title": "I Do",
+          "year": 1921,
+          "evidence": "https://archivewatch.org/item/silent-i-do/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-she",
+          "title": "She",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/silent-she/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-california-straight-ahead",
+          "title": "California Straight Ahead",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/silent-california-straight-ahead/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-the-seventh-day",
+          "title": "The Seventh Day",
+          "year": 1922,
+          "evidence": "https://archivewatch.org/item/silent-the-seventh-day/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-cameo-kirby",
+          "title": "Cameo Kirby",
+          "year": 1923,
+          "evidence": "https://archivewatch.org/item/silent-cameo-kirby/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-karin-ingmarsdotter",
+          "title": "Karin Ingmarsdotter",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/silent-karin-ingmarsdotter/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-the-cradle-of-courage",
+          "title": "The Cradle of Courage",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/silent-the-cradle-of-courage/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-now-or-never",
+          "title": "Now or Never",
+          "year": 1921,
+          "evidence": "https://archivewatch.org/item/silent-now-or-never/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-humoresque",
+          "title": "Humoresque",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/silent-humoresque/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-a-kiss-for-cinderella",
+          "title": "A Kiss for Cinderella",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/silent-a-kiss-for-cinderella/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-the-sawmill",
+          "title": "The Sawmill",
+          "year": 1922,
+          "evidence": "https://archivewatch.org/item/silent-the-sawmill/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-mad-love",
+          "title": "Mad Love",
+          "year": 1922,
+          "evidence": "https://archivewatch.org/item/silent-mad-love/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-lazybones",
+          "title": "Lazybones",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/silent-lazybones/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-north-of-hudson-bay",
+          "title": "North of Hudson Bay",
+          "year": 1923,
+          "evidence": "https://archivewatch.org/item/silent-north-of-hudson-bay/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-sky-high",
+          "title": "Sky High",
+          "year": 1922,
+          "evidence": "https://archivewatch.org/item/silent-sky-high/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-madame-behave",
+          "title": "Madame Behave",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/silent-madame-behave/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "high-dizzy",
+          "title": "High and Dizzy",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/high-dizzy/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        }
+      ]
     },
     {
       "name": "Government film",
-      "query": "collection:usgovfilms AND mediatype:movies"
+      "query": "mediatype:movies AND (collection:fedflix OR collection:usgovfilms OR subject:\"United States government\" OR creator:\"United States Government\")",
+      "featured": [
+        {
+          "identifier": "Adventur1948",
+          "title": "The Adventures of Junior Raindrop",
+          "year": 1948,
+          "evidence": "https://findanyfootage.com/films/the-adventures-of-junior-raindrop-1948",
+          "rightsNote": "Public domain reported by source",
+          "seed": true,
+          "mediaUrl": "https://archive.org/download/Adventur1948/Adventur1948.mp4"
+        },
+        {
+          "identifier": "gov.ntis.ava18890vnb1",
+          "title": "Vision of the Wild",
+          "year": 1990,
+          "evidence": "https://findanyfootage.com/films/vision-of-the-wild-1990",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dot.fhwa.ttp.vh-315",
+          "title": "Your Roadmap to the Internet",
+          "year": 1995,
+          "evidence": "https://findanyfootage.com/films/your-roadmap-to-the-internet-via-the-bureau-of-transportation-statistics-1995",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.usda.fs.mtdc.0823-2d01-mtdc.2.2",
+          "title": "Constructing Trail Switchbacks",
+          "year": 1995,
+          "evidence": "https://findanyfootage.com/films/constructing-trail-switchbacks-1995",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.usda.fs.mtdc.0823-2d01-mtdc.4.4",
+          "title": "Surface Water Control Techniques for Trail Maintenance",
+          "year": 1992,
+          "evidence": "https://findanyfootage.com/films/surface-water-control-techniques-for-trail-maintenance-1992",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "DuckandC1951",
+          "title": "Duck and Cover",
+          "year": 1951,
+          "evidence": "https://findanyfootage.com/films/duck-and-cover-1951",
+          "rightsNote": "Public domain reported by source",
+          "seed": true,
+          "mediaUrl": "https://archive.org/download/DuckandC1951/DuckandC1951.ia.mp4"
+        },
+        {
+          "identifier": "gov.dod.dimoc.39349",
+          "title": "I Saw Kitty Hawk",
+          "year": 1975,
+          "evidence": "https://findanyfootage.com/films/i-saw-kitty-hawk-1975",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.11274",
+          "title": "Individualized Instruction",
+          "year": 1975,
+          "evidence": "https://findanyfootage.com/films/individualized-instruction-1975",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.41464",
+          "title": "Review of Series and Parallel Resistive Circuits",
+          "year": 1975,
+          "evidence": "https://findanyfootage.com/films/review-of-series-and-parallel-resistive-circuits-1975",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.39501",
+          "title": "Selecting Instructional Media",
+          "year": 1975,
+          "evidence": "https://findanyfootage.com/films/selecting-instructional-media-1975",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.11178",
+          "title": "The Navigators",
+          "year": 1975,
+          "evidence": "https://findanyfootage.com/films/the-navigators-1975",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.ntis.ava03129vnb1",
+          "title": "Time of Apollo",
+          "year": 1975,
+          "evidence": "https://findanyfootage.com/films/time-of-apollo-1975",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.34915",
+          "title": "HANDEL'S MESSIAH AT THE NAVAL ACADEMY",
+          "year": 1976,
+          "evidence": "https://findanyfootage.com/films/handel-s-messiah-at-the-naval-academy-1976",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.38431",
+          "title": "History of the Air Force - 1908-1916",
+          "year": 1976,
+          "evidence": "https://findanyfootage.com/films/history-of-the-air-force-1908-1916-1976",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.38432",
+          "title": "History of the Air Force - 1917-1930",
+          "year": 1976,
+          "evidence": "https://findanyfootage.com/films/history-of-the-air-force-1917-1930-1976",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.38433",
+          "title": "HISTORY OF THE AIR FORCE - 1931-1941",
+          "year": 1976,
+          "evidence": "https://findanyfootage.com/films/history-of-the-air-force-1931-1941-1976",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.38434",
+          "title": "HISTORY OF THE AIR FORCE - 1942-1943",
+          "year": 1976,
+          "evidence": "https://findanyfootage.com/films/history-of-the-air-force-1942-1943-1976",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.38435",
+          "title": "HISTORY OF THE AIR FORCE - 1944-1945",
+          "year": 1976,
+          "evidence": "https://findanyfootage.com/films/history-of-the-air-force-1944-1945-1976",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.38436",
+          "title": "History of the Air Force - 1946-1953",
+          "year": 1976,
+          "evidence": "https://findanyfootage.com/films/history-of-the-air-force-1946-1953-1976",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.66335",
+          "title": "Introduction to the Principles of Stored Products Pest Management",
+          "year": 1976,
+          "evidence": "https://findanyfootage.com/films/introduction-to-the-principles-of-stored-products-pest-management-1976",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.38375",
+          "title": "Always Vigilant - Civil Air Patrol Volunteers",
+          "year": 1977,
+          "evidence": "https://findanyfootage.com/films/always-vigilant-civil-air-patrol-volunteers-1977",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.31305",
+          "title": "THANK YOU SAFETY SUE",
+          "year": 1977,
+          "evidence": "https://findanyfootage.com/films/thank-you-safety-sue-1977",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.38588",
+          "title": "Falcons on the Wing",
+          "year": 1978,
+          "evidence": "https://findanyfootage.com/films/falcons-on-the-wing-1978",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.69022",
+          "title": "Language Power for Peace",
+          "year": 1978,
+          "evidence": "https://findanyfootage.com/films/language-power-for-peace-1978",
+          "rightsNote": "Public domain (US Government work)",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dot.fhwa.ttp.vh-356",
+          "title": "Training: The Obscured Advantage",
+          "year": 1996,
+          "evidence": "https://findanyfootage.com/films/training-the-obscured-advantage-1996",
+          "rightsNote": "Public domain (US Government work), as reported by source",
+          "seed": true
+        }
+      ]
     },
     {
       "name": "Animation",
-      "query": "collection:animationandcartoons AND mediatype:movies AND year:[1900 TO 1929]"
+      "query": "mediatype:movies AND (collection:animationandcartoons OR subject:cartoons OR subject:animation)",
+      "featured": [
+        {
+          "identifier": "Gertie",
+          "title": "Gertie the Dinosaur",
+          "year": 1914,
+          "evidence": "https://publicdomainreview.org/collection/gertie-the-dinosaur-1914",
+          "rightsNote": "Underlying film public domain; digital-copy rights unclear; use archive player",
+          "seed": true
+        },
+        {
+          "identifier": "Adventur1948",
+          "title": "The Adventures of Junior Raindrop",
+          "year": 1948,
+          "evidence": "https://findanyfootage.com/films/the-adventures-of-junior-raindrop-1948",
+          "rightsNote": "Public domain reported by source",
+          "seed": true,
+          "mediaUrl": "https://archive.org/download/Adventur1948/Adventur1948.mp4"
+        },
+        {
+          "identifier": "JohnnyLe1946",
+          "title": "Johnny Learns His Manners",
+          "year": 1946,
+          "evidence": "https://findanyfootage.com/films/johnny-learns-his-manners-1946",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "6215_Bobby_Bumps_Starts_for_School_01_21_57_20",
+          "title": "Bobby Bumps Starts for School",
+          "year": 1917,
+          "evidence": "https://findanyfootage.com/films/bobby-bumps-starts-for-school-1917",
+          "rightsNote": "Underlying film public domain in US by age; use archive player",
+          "seed": true
+        },
+        {
+          "identifier": "DrawingA1941",
+          "title": "Drawing Account",
+          "year": 1941,
+          "evidence": "https://findanyfootage.com/films/drawing-account-1941",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "DuckandC1951",
+          "title": "Duck and Cover",
+          "year": 1951,
+          "evidence": "https://findanyfootage.com/films/duck-and-cover-1951",
+          "rightsNote": "Public domain reported by source",
+          "seed": true,
+          "mediaUrl": "https://archive.org/download/DuckandC1951/DuckandC1951.ia.mp4"
+        },
+        {
+          "identifier": "alice-the-jail-bird-1925",
+          "title": "Alice the Jail Bird",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/alice-the-jail-bird-1925/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-the-pied-piper",
+          "title": "The Pied Piper",
+          "year": 1924,
+          "evidence": "https://archivewatch.org/item/silent-the-pied-piper/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "alice-in-the-jungle-1925",
+          "title": "Alice in the Jungle",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/alice-in-the-jungle-1925/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "fiddlesticks_1930",
+          "title": "Fiddlesticks",
+          "year": 1930,
+          "evidence": "https://archivewatch.org/item/fiddlesticks_1930/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "the-museum_1930",
+          "title": "The Museum",
+          "year": 1930,
+          "evidence": "https://archivewatch.org/item/the-museum_1930/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "the-fire-fighters_1930",
+          "title": "The Fire Fighters",
+          "year": 1930,
+          "evidence": "https://archivewatch.org/item/the-fire-fighters_1930/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "alices-wild-west-show-1924",
+          "title": "Alice's Wild West Show",
+          "year": 1924,
+          "evidence": "https://archivewatch.org/item/alices-wild-west-show-1924/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "FELIXTHECATTRIFLESWITHTIME",
+          "title": "Felix The Cat Trifles with Time",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/FELIXTHECATTRIFLESWITHTIME/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "spooks_1930",
+          "title": "Spooks",
+          "year": 1930,
+          "evidence": "https://archivewatch.org/item/spooks_1930/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "congo-jazz_1930",
+          "title": "Congo Jazz",
+          "year": 1930,
+          "evidence": "https://archivewatch.org/item/congo-jazz_1930/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-dinky-doodle-in-the-hunt",
+          "title": "Dinky Doodle in The Hunt",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/silent-dinky-doodle-in-the-hunt/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "my-pal-paul_1930",
+          "title": "My Pal Paul",
+          "year": 1930,
+          "evidence": "https://archivewatch.org/item/my-pal-paul_1930/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "alice-rattled-by-rats-1925",
+          "title": "Alice Rattled by Rats",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/alice-rattled-by-rats-1925/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "xd10654cfelixthecatmosvwr",
+          "title": "Felix the Cat Cartoon \" Felix Out of Luck \"",
+          "year": 1924,
+          "evidence": "https://archivewatch.org/item/xd10654cfelixthecatmosvwr/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "Felix_DoublesforDarwin_NoAudio",
+          "title": "Felix Doubles for Darwin",
+          "year": 1924,
+          "evidence": "https://archivewatch.org/item/Felix_DoublesforDarwin_NoAudio/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "Felix_FindsOut_NoAudio",
+          "title": "Felix Finds Out",
+          "year": 1924,
+          "evidence": "https://archivewatch.org/item/Felix_FindsOut_NoAudio/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-felix-finds-em-fickle",
+          "title": "Felix Finds ’Em Fickle",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/silent-felix-finds-em-fickle/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "Felix_GetstheCan_NoAudio",
+          "title": "Felix Gets the Can",
+          "year": 1924,
+          "evidence": "https://archivewatch.org/item/Felix_GetstheCan_NoAudio/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "felixtripsthrutoyland-1925",
+          "title": "Felix Trips Thru Toyland",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/felixtripsthrutoyland-1925/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "silent-symphonie-diagonale-aka-symphonie-diaganale",
+          "title": "Symphonie diagonale AKA Symphonie diaganale",
+          "year": 1924,
+          "evidence": "https://archivewatch.org/item/silent-symphonie-diagonale-aka-symphonie-diaganale/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "leopard-spots-1925",
+          "title": "The Leopard's Spots",
+          "year": 1925,
+          "evidence": "https://archivewatch.org/item/leopard-spots-1925/",
+          "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
+          "seed": true,
+          "primaryPage": true
+        },
+        {
+          "identifier": "isforAto1953",
+          "title": "A Is for Atom",
+          "year": 1953,
+          "evidence": "https://findanyfootage.com/films/a-is-for-atom-1953",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        }
+      ]
     },
     {
       "name": "Historical footage",
-      "query": "collection:prelinger AND mediatype:movies AND year:[1900 TO 1940]"
+      "query": "mediatype:movies AND (collection:prelinger OR collection:stock_footage OR subject:\"historical footage\" OR subject:\"archival footage\" OR subject:newsreels)",
+      "featured": [
+        {
+          "identifier": "TripDown1905",
+          "title": "A Trip Down Market Street",
+          "year": 1906,
+          "evidence": "https://findanyfootage.com/films/a-trip-down-market-street-before-the-fire-1906",
+          "rightsNote": "Public domain reported by source",
+          "seed": true,
+          "mediaUrl": "https://archive.org/download/TripDown1905/TripDown1905.mp4"
+        },
+        {
+          "identifier": "EdisonNe1906",
+          "title": "San Francisco Earthquake Aftermath",
+          "year": 1906,
+          "evidence": "https://findanyfootage.com/films/edison-newsreels-san-francisco-earthquake-aftermath-1906",
+          "rightsNote": "Public domain reported by source",
+          "seed": true,
+          "mediaUrl": "https://archive.org/download/EdisonNe1906/EdisonNe1906.mp4"
+        },
+        {
+          "identifier": "PanamaPa1915",
+          "title": "Panama-Pacific International Exposition",
+          "year": 1915,
+          "evidence": "https://findanyfootage.com/films/panama-pacific-international-exposition-1915",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "ParadeCe1912",
+          "title": "Parade Celebrating Chinese Republic",
+          "year": 1912,
+          "evidence": "https://findanyfootage.com/films/parade-celebrating-chinese-republic-1912",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "TwinPeak1917",
+          "title": "Twin Peaks Tunnel Construction and Opening",
+          "year": 1917,
+          "evidence": "https://findanyfootage.com/films/twin-peaks-tunnel-construction-and-opening-1917",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "Centuryo1933",
+          "title": "Century of Progress Exposition: Wings of a Century",
+          "year": 1933,
+          "evidence": "https://findanyfootage.com/films/century-of-progress-exposition-wings-of-a-century-1933",
+          "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "SanFranc1906",
+          "title": "San Francisco Earthquake Aftermath, Part 1",
+          "year": 1906,
+          "evidence": "https://findanyfootage.com/films/san-francisco-earthquake-aftermath-part-1-1906",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "SanFranc1906_2",
+          "title": "San Francisco Earthquake Aftermath, Part 2",
+          "year": 1906,
+          "evidence": "https://findanyfootage.com/films/san-francisco-earthquake-aftermath-part-2-1906",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "TruthAbo1912",
+          "title": "The Truth About the North Pole",
+          "year": 1912,
+          "evidence": "https://findanyfootage.com/films/the-truth-about-the-north-pole-1912",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Throught1912",
+          "title": "Through the Canal Bottom",
+          "year": 1912,
+          "evidence": "https://findanyfootage.com/films/through-the-canal-bottom-1912",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Californ1913",
+          "title": "California State Fair Highlights",
+          "year": 1913,
+          "evidence": "https://findanyfootage.com/films/california-state-fair-highlights-1913",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Completi1914",
+          "title": "Completion of Northwestern Pacific Rail Road (Part I)",
+          "year": 1914,
+          "evidence": "https://findanyfootage.com/films/completion-of-northwestern-pacific-rail-road-part-i-1914",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Panamaby1914",
+          "title": "Panama by Air (Reel 4)",
+          "year": 1914,
+          "evidence": "https://findanyfootage.com/films/panama-by-air-reel-4-1914",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "RedwoodE1914",
+          "title": "Redwood Empire Special and Lumber Mills",
+          "year": 1914,
+          "evidence": "https://findanyfootage.com/films/redwood-empire-special-and-lumber-mills-1914",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "LincolnH1915",
+          "title": "Lincoln Highway Dedication",
+          "year": 1915,
+          "evidence": "https://findanyfootage.com/films/lincoln-highway-dedication-1915",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "StoryofJ1915",
+          "title": "The Story of Jewel City",
+          "year": 1915,
+          "evidence": "https://findanyfootage.com/films/the-story-of-jewel-city-1915",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "DetroitN1917",
+          "title": "Detroit News Newsreel",
+          "year": 1917,
+          "evidence": "https://findanyfootage.com/films/detroit-news-newsreel-1917",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "KayStins1917",
+          "title": "Kay Stinson, Aviator",
+          "year": 1917,
+          "evidence": "https://findanyfootage.com/films/kay-stinson-aviator-1917",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "MountTam1917",
+          "title": "Mount Tamalpais Gravity Railroad",
+          "year": 1917,
+          "evidence": "https://findanyfootage.com/films/mount-tamalpais-gravity-railroad-1917",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "UnitedRa1917",
+          "title": "United Railroads Employees Strike",
+          "year": 1917,
+          "evidence": "https://findanyfootage.com/films/united-railroads-employees-strike-1917",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "OaklandO1918",
+          "title": "Oakland Oaks Baseball Season Opens",
+          "year": 1918,
+          "evidence": "https://findanyfootage.com/films/oakland-oaks-baseball-season-opens-1918",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "cornwall_ny_celebration",
+          "title": "Cornwall, N.Y., Memorial Day Celebration 1920",
+          "year": 1920,
+          "evidence": "https://findanyfootage.com/films/cornwall-n-y-memorial-day-celebration-1920",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "SeeingLo1920",
+          "title": "Seeing London",
+          "year": 1920,
+          "evidence": "https://findanyfootage.com/films/seeing-london-1920",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Californ1924",
+          "title": "California Cotton Mills",
+          "year": 1924,
+          "evidence": "https://findanyfootage.com/films/california-cotton-mills-1924",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Kinogram1924",
+          "title": "Kinograms Newsreel, 1924",
+          "year": 1924,
+          "evidence": "https://findanyfootage.com/films/kinograms-newsreel-1924",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "ChineseL1925",
+          "title": "Chinese Lion Dance: Marysville, California",
+          "year": 1925,
+          "evidence": "https://findanyfootage.com/films/chinese-lion-dance-marysville-california-1925",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "DoleAirR1927",
+          "title": "Dole Air Race, 1927",
+          "year": 1927,
+          "evidence": "https://findanyfootage.com/films/dole-air-race-1927",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Lindberg1927",
+          "title": "Lindbergh's Flight and Return",
+          "year": 1927,
+          "evidence": "https://findanyfootage.com/films/lindbergh-s-flight-and-return-1927",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Martinez1927",
+          "title": "Martinez, California Scenes",
+          "year": 1927,
+          "evidence": "https://findanyfootage.com/films/martinez-california-scenes-1927",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "RenoFloo1927",
+          "title": "Reno Flood",
+          "year": 1927,
+          "evidence": "https://findanyfootage.com/films/reno-flood-1927",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Californ1929",
+          "title": "California State Highway 101 Opening",
+          "year": 1929,
+          "evidence": "https://findanyfootage.com/films/california-state-highway-101-opening-1929",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "SanFranc1932_2",
+          "title": "San Francisco-Oakland Bay Bridge Groundbreaking",
+          "year": 1932,
+          "evidence": "https://findanyfootage.com/films/san-francisco-oakland-bay-bridge-groundbreaking-1932",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "ChicagoW1933",
+          "title": "Amateur film: Chicago World's Fair",
+          "year": 1933,
+          "evidence": "https://findanyfootage.com/films/amateur-film-chicago-world-s-fair-1933",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "Griffith1933",
+          "title": "Griffith Park Relief Workers Demonstration",
+          "year": 1933,
+          "evidence": "https://findanyfootage.com/films/griffith-park-relief-workers-demonstration-1933",
+          "rightsNote": "Public domain",
+          "seed": true
+        },
+        {
+          "identifier": "SanFranc1934",
+          "title": "San Francisco General Strike (Part I)",
+          "year": 1934,
+          "evidence": "https://findanyfootage.com/films/san-francisco-general-strike-part-i-1934",
+          "rightsNote": "Public domain",
+          "seed": true
+        }
+      ]
+    },
+    {
+      "name": "Doctor Who",
+      "query": "official-youtube",
+      "provider": "youtube",
+      "featured": [
+        {
+          "identifier": "Eh6OaG-h6Tg",
+          "title": "Four to Doomsday",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1982,
+          "evidence": "https://www.youtube.com/watch?v=Eh6OaG-h6Tg",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "YYMssghKsrQ",
+          "title": "The Invasion of Time",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1978,
+          "evidence": "https://www.youtube.com/watch?v=YYMssghKsrQ",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "3d8-SSp0LgU",
+          "title": "Time and the Rani",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1987,
+          "evidence": "https://www.youtube.com/watch?v=3d8-SSp0LgU",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "FtPuJzBBiuo",
+          "title": "The Greatest Show in the Galaxy",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1988,
+          "evidence": "https://www.youtube.com/watch?v=FtPuJzBBiuo",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "Q59CT8RnMDo",
+          "title": "The Invasion",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1968,
+          "evidence": "https://www.youtube.com/watch?v=Q59CT8RnMDo",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "5AxtCgnCQ7c",
+          "title": "Underworld",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1978,
+          "evidence": "https://www.youtube.com/watch?v=5AxtCgnCQ7c",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "9FCoVpEYvzo",
+          "title": "Arc of Infinity",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1983,
+          "evidence": "https://www.youtube.com/watch?v=9FCoVpEYvzo",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "7BfZY65QMJg",
+          "title": "The Three Doctors",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1973,
+          "evidence": "https://www.youtube.com/watch?v=7BfZY65QMJg",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "37HTMmBM2eU",
+          "title": "The Time Warrior",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1973,
+          "evidence": "https://www.youtube.com/watch?v=37HTMmBM2eU",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "HK2nZhGPJx0",
+          "title": "The Time Monster",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1972,
+          "evidence": "https://www.youtube.com/watch?v=HK2nZhGPJx0",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "xOINFU0H_Vc",
+          "title": "Day of the Daleks",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1972,
+          "evidence": "https://www.youtube.com/watch?v=xOINFU0H_Vc",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "hvdkpiHObak",
+          "title": "The Ambassadors of Death",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1970,
+          "evidence": "https://www.youtube.com/watch?v=hvdkpiHObak",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "4nP-WmsPERI",
+          "title": "Colony in Space",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1971,
+          "evidence": "https://www.youtube.com/watch?v=4nP-WmsPERI",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "o1GvKLllyYE",
+          "title": "Inferno",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1970,
+          "evidence": "https://www.youtube.com/watch?v=o1GvKLllyYE",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "TTgEv67pI4k",
+          "title": "Death to the Daleks",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1974,
+          "evidence": "https://www.youtube.com/watch?v=TTgEv67pI4k",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "tdico3v7ZuA",
+          "title": "Planet of the Daleks",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1973,
+          "evidence": "https://www.youtube.com/watch?v=tdico3v7ZuA",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "OOqUNoPQdfE",
+          "title": "Invasion of the Dinosaurs",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1974,
+          "evidence": "https://www.youtube.com/watch?v=OOqUNoPQdfE",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "TZRMbwSR8cA",
+          "title": "The Mind of Evil",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1971,
+          "evidence": "https://www.youtube.com/watch?v=TZRMbwSR8cA",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "mXH06Ld6CJI",
+          "title": "Time-Flight",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1982,
+          "evidence": "https://www.youtube.com/watch?v=mXH06Ld6CJI",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "bkaUH1b3m4E",
+          "title": "The Masque of Mandragora",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1976,
+          "evidence": "https://www.youtube.com/watch?v=bkaUH1b3m4E",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "Hq8o9i1S0Ls",
+          "title": "The Talons of Weng-Chiang",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1977,
+          "evidence": "https://www.youtube.com/watch?v=Hq8o9i1S0Ls",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "NQ5SjpZdW8I",
+          "title": "The Seeds of Doom",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1976,
+          "evidence": "https://www.youtube.com/watch?v=NQ5SjpZdW8I",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "J8h-DZZpu1Y",
+          "title": "The Visitation",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1982,
+          "evidence": "https://www.youtube.com/watch?v=J8h-DZZpu1Y",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "mTutUdcqqac",
+          "title": "The Brain of Morbius",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1976,
+          "evidence": "https://www.youtube.com/watch?v=mTutUdcqqac",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "f0-HXSFFy7M",
+          "title": "Kinda",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1982,
+          "evidence": "https://www.youtube.com/watch?v=f0-HXSFFy7M",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "lLBHbt9QYFU",
+          "title": "Pyramids of Mars",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1975,
+          "evidence": "https://www.youtube.com/watch?v=lLBHbt9QYFU",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        },
+        {
+          "identifier": "JZKID-Dl94A",
+          "title": "The Aztecs",
+          "provider": "youtube",
+          "kind": "Complete story",
+          "year": 1964,
+          "evidence": "https://www.youtube.com/watch?v=JZKID-Dl94A",
+          "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true
+        }
+      ]
     }
   ],
-  "remoteConfigUrl": "https://alihart-writes.github.io/archive-relay/settings.json"
+  "remoteConfigUrl": "https://alihart-writes.github.io/archive-relay/settings.json",
+  "catalogVersion": 6
 }
