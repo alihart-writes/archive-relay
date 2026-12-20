@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Archive Relay — Channel subscriptions</title>
+  </head>
+  <body>
+    <outline text="Archive Relay" title="Archive Relay">
+      <outline text="Educational films" title="Archive Relay — Educational films" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-educational-films.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=educational-films" />
+      <outline text="Silent cinema" title="Archive Relay — Silent cinema" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-silent-cinema.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=silent-cinema" />
+      <outline text="Government film" title="Archive Relay — Government film" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-government-film.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=government-film" />
+      <outline text="Animation" title="Archive Relay — Animation" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-animation.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=animation" />
+      <outline text="Historical footage" title="Archive Relay — Historical footage" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-historical-footage.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=historical-footage" />
+      <outline text="Doctor Who" title="Archive Relay — Doctor Who" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-doctor-who.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=doctor-who" />
+      <outline text="Newsreels" title="Archive Relay — Newsreels" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-newsreels.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=newsreels" />
+      <outline text="Documentaries" title="Archive Relay — Documentaries" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-documentaries.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=documentaries" />
+      <outline text="Palestine" title="Archive Relay — Palestine" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-palestine.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=palestine" />
+      <outline text="Star Trek" title="Archive Relay — Star Trek" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-star-trek.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=star-trek" />
+      <outline text="90s Cartoons" title="Archive Relay — 90s Cartoons" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-90s-cartoons.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=90s-cartoons" />
+      <outline text="Nirvana / Kurt Cobain" title="Archive Relay — Nirvana / Kurt Cobain" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-nirvana-kurt-cobain.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=nirvana-kurt-cobain" />
+    </outline>
+  </body>
+</opml>
