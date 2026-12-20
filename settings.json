@@ -231,6 +231,462 @@
           "evidence": "https://findanyfootage.com/films/about-bananas-1935",
           "rightsNote": "Public domain",
           "seed": true
+        },
+        {
+          "identifier": "WhyStudy1955_2",
+          "title": "Why Study Science?",
+          "year": 1955,
+          "evidence": "https://findanyfootage.com/films/why-study-science-1955",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/WhyStudy1955_2"
+        },
+        {
+          "identifier": "HomeElec1944",
+          "title": "Home Electrical Appliances",
+          "year": 1944,
+          "evidence": "https://findanyfootage.com/films/home-electrical-appliances-1944",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/HomeElec1944"
+        },
+        {
+          "identifier": "Sciencei1956_11",
+          "title": "Science in Action: The Flow of Heat (Part I)",
+          "year": 1956,
+          "evidence": "https://findanyfootage.com/films/science-in-action-the-flow-of-heat-part-i-1956",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Sciencei1956_11"
+        },
+        {
+          "identifier": "Sciencei1956_12",
+          "title": "Science in Action: The Flow of Heat (Part II)",
+          "year": 1956,
+          "evidence": "https://findanyfootage.com/films/science-in-action-the-flow-of-heat-part-ii-1956",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Sciencei1956_12"
+        },
+        {
+          "identifier": "Animalsi1937",
+          "title": "Animals in Modern Life",
+          "year": 1937,
+          "evidence": "https://findanyfootage.com/films/animals-in-modern-life-1937",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Animalsi1937"
+        },
+        {
+          "identifier": "atom_and_biological_science",
+          "title": "The Atom and Biological Science",
+          "year": 1952,
+          "evidence": "https://findanyfootage.com/films/the-atom-and-biological-science-1952",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/atom_and_biological_science"
+        },
+        {
+          "identifier": "Sciencei1956_9",
+          "title": "Science in Action: Submarines (Part I)",
+          "year": 1956,
+          "evidence": "https://findanyfootage.com/films/science-in-action-submarines-part-i-1956",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Sciencei1956_9"
+        },
+        {
+          "identifier": "Sciencei1956_10",
+          "title": "Science in Action: Submarines (Part II)",
+          "year": 1956,
+          "evidence": "https://findanyfootage.com/films/science-in-action-submarines-part-ii-1956",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Sciencei1956_10"
+        },
+        {
+          "identifier": "ScienceAndAg",
+          "title": "Science and Agriculture: The Soy Bean",
+          "year": 1952,
+          "evidence": "https://findanyfootage.com/films/science-and-agriculture-the-soy-bean-1952",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/ScienceAndAg"
+        },
+        {
+          "identifier": "FilmRese1956",
+          "title": "Film Research and Learning",
+          "year": 1956,
+          "evidence": "https://findanyfootage.com/films/film-research-and-learning-1956",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/FilmRese1956"
+        },
+        {
+          "identifier": "Sciencei1956_8",
+          "title": "Science in Action: Rivers of Ice (Part II)",
+          "year": 1956,
+          "evidence": "https://findanyfootage.com/films/science-in-action-rivers-of-ice-part-ii-1956",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Sciencei1956_8"
+        },
+        {
+          "identifier": "Powersof1947",
+          "title": "The Powers of Congress",
+          "year": 1947,
+          "evidence": "https://findanyfootage.com/films/the-powers-of-congress-1947",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Powersof1947"
+        },
+        {
+          "identifier": "what_is_a_corporation",
+          "title": "What Is A Corporation?",
+          "year": 1949,
+          "evidence": "https://findanyfootage.com/films/what-is-a-corporation-1949",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/what_is_a_corporation"
+        },
+        {
+          "identifier": "Riversof1947",
+          "title": "Rivers of the Pacific Slope",
+          "year": 1947,
+          "evidence": "https://findanyfootage.com/films/rivers-of-the-pacific-slope-1947",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Riversof1947"
+        },
+        {
+          "identifier": "Immigrat1946",
+          "title": "Immigration",
+          "year": 1946,
+          "evidence": "https://findanyfootage.com/films/immigration-1946",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Immigrat1946"
+        },
+        {
+          "identifier": "AlaskaAM1948",
+          "title": "Alaska: A Modern Frontier (Revised edition)",
+          "year": 1948,
+          "evidence": "https://findanyfootage.com/films/alaska-a-modern-frontier-revised-edition-1948",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/AlaskaAM1948"
+        },
+        {
+          "identifier": "new_world_through_chemistry",
+          "title": "New World Through Chemistry",
+          "evidence": "https://findanyfootage.com/films/new-world-through-chemistry",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/new_world_through_chemistry"
+        },
+        {
+          "identifier": "Bookkeep1945",
+          "title": "Bookkeeping and Accounting",
+          "year": 1945,
+          "evidence": "https://findanyfootage.com/films/bookkeeping-and-accounting-1945",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Bookkeep1945"
+        },
+        {
+          "identifier": "we_use_power",
+          "title": "We Use Power",
+          "year": 1956,
+          "evidence": "https://findanyfootage.com/films/we-use-power-1956",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/we_use_power"
+        },
+        {
+          "identifier": "freedom_to_learn",
+          "title": "Freedom to Learn",
+          "year": 1954,
+          "evidence": "https://findanyfootage.com/films/freedom-to-learn-1954",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/freedom_to_learn"
+        },
+        {
+          "identifier": "how_man_made_day",
+          "title": "How Man Made Day",
+          "evidence": "https://findanyfootage.com/films/how-man-made-day",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/how_man_made_day"
+        },
+        {
+          "identifier": "MakingFi1954",
+          "title": "Making Films That Teach",
+          "year": 1954,
+          "evidence": "https://findanyfootage.com/films/making-films-that-teach-1954",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/MakingFi1954"
+        },
+        {
+          "identifier": "Machinis1942",
+          "title": "The Machinist and Tool Maker",
+          "year": 1942,
+          "evidence": "https://findanyfootage.com/films/the-machinist-and-tool-maker-1942",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Machinis1942"
+        },
+        {
+          "identifier": "Alchemis1940",
+          "title": "The Alchemist In Hollywood (Part I)",
+          "year": 1940,
+          "evidence": "https://findanyfootage.com/films/the-alchemist-in-hollywood-part-i-1940",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Alchemis1940"
+        },
+        {
+          "identifier": "insects",
+          "title": "Insects",
+          "evidence": "https://findanyfootage.com/films/insects",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/insects"
+        },
+        {
+          "identifier": "LawandSo1949",
+          "title": "Law and Social Controls",
+          "year": 1949,
+          "evidence": "https://findanyfootage.com/films/law-and-social-controls-1949",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/LawandSo1949"
+        },
+        {
+          "identifier": "Practici1953",
+          "title": "Practicing Democracy in the Classroom",
+          "year": 1953,
+          "evidence": "https://findanyfootage.com/films/practicing-democracy-in-the-classroom-1953",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Practici1953"
+        },
+        {
+          "identifier": "Learning1959",
+          "title": "Learning to Set Type",
+          "year": 1959,
+          "evidence": "https://findanyfootage.com/films/learning-to-set-type-1959",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Learning1959"
+        },
+        {
+          "identifier": "BuildYou1948",
+          "title": "Build Your Vocabulary",
+          "year": 1948,
+          "evidence": "https://findanyfootage.com/films/build-your-vocabulary-1948",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/BuildYou1948"
+        },
+        {
+          "identifier": "Problems1944",
+          "title": "Problems of Housing",
+          "year": 1944,
+          "evidence": "https://findanyfootage.com/films/problems-of-housing-1944",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Problems1944"
+        },
+        {
+          "identifier": "HeartThe1950",
+          "title": "The Heart",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/the-heart-1950",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/HeartThe1950"
+        },
+        {
+          "identifier": "CityWate1941",
+          "title": "City Water Supply",
+          "year": 1941,
+          "evidence": "https://findanyfootage.com/films/city-water-supply-1941",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/CityWate1941"
+        },
+        {
+          "identifier": "CitiesHowThe",
+          "title": "Cities How They Grow",
+          "year": 1952,
+          "evidence": "https://findanyfootage.com/films/cities-how-they-grow-1952",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/CitiesHowThe"
+        },
+        {
+          "identifier": "EnglishC1949",
+          "title": "English Children: Life in the City",
+          "year": 1949,
+          "evidence": "https://findanyfootage.com/films/english-children-life-in-the-city-1949",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/EnglishC1949"
+        },
+        {
+          "identifier": "Children1940",
+          "title": "The Children Must Learn",
+          "year": 1940,
+          "evidence": "https://findanyfootage.com/films/the-children-must-learn-1940",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Children1940"
+        },
+        {
+          "identifier": "FunofBei1950",
+          "title": "The Fun of Being Thoughtful",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/the-fun-of-being-thoughtful-1950",
+          "sourceUrl": "https://archive.org/details/FunofBei1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "BetterUs1950",
+          "title": "Better Use of Leisure Time",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/better-use-of-leisure-time-1950",
+          "sourceUrl": "https://archive.org/details/BetterUs1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "HowQuiet1953",
+          "title": "How Quiet Helps at School",
+          "year": 1953,
+          "evidence": "https://findanyfootage.com/films/how-quiet-helps-at-school-1953",
+          "sourceUrl": "https://archive.org/details/HowQuiet1953",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Pioneers1942",
+          "title": "Pioneers of the Plains",
+          "year": 1942,
+          "evidence": "https://findanyfootage.com/films/pioneers-of-the-plains-1942",
+          "sourceUrl": "https://archive.org/details/Pioneers1942",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "ParkCons1938",
+          "title": "Park Conscious",
+          "year": 1938,
+          "evidence": "https://findanyfootage.com/films/park-conscious-1938",
+          "sourceUrl": "https://archive.org/details/ParkCons1938",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "FarWeste1955",
+          "title": "Far Western States (2nd edition)",
+          "year": 1955,
+          "evidence": "https://findanyfootage.com/films/far-western-states-2nd-edition-1955",
+          "sourceUrl": "https://archive.org/details/FarWeste1955",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "WaystoSe1950",
+          "title": "Ways to Settle Disputes",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/ways-to-settle-disputes-1950",
+          "sourceUrl": "https://archive.org/details/WaystoSe1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Natureof1948",
+          "title": "The Nature of Sound",
+          "year": 1948,
+          "evidence": "https://findanyfootage.com/films/the-nature-of-sound-1948",
+          "sourceUrl": "https://archive.org/details/Natureof1948",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Southwestern_2",
+          "title": "Southwestern States, Second Edition",
+          "year": 1953,
+          "evidence": "https://findanyfootage.com/films/southwestern-states-second-edition-1953",
+          "sourceUrl": "https://archive.org/details/Southwestern_2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "passenger_train",
+          "title": "The Passenger Train",
+          "year": 1940,
+          "evidence": "https://findanyfootage.com/films/the-passenger-train-1940",
+          "sourceUrl": "https://archive.org/details/passenger_train",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Peopleof1940",
+          "title": "People of Western China",
+          "year": 1940,
+          "evidence": "https://findanyfootage.com/films/people-of-western-china-1940",
+          "sourceUrl": "https://archive.org/details/Peopleof1940",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "PlayingT1950",
+          "title": "Playing Together",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/playing-together-1950",
+          "sourceUrl": "https://archive.org/details/PlayingT1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "LetsShar1950",
+          "title": "Let's Share With Others",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/let-s-share-with-others-1950",
+          "sourceUrl": "https://archive.org/details/LetsShar1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Kingdomo1945",
+          "title": "The Kingdom of Plastics",
+          "year": 1945,
+          "evidence": "https://findanyfootage.com/films/the-kingdom-of-plastics-1945",
+          "sourceUrl": "https://archive.org/details/Kingdomo1945",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "WhatIsBu1948",
+          "title": "What Is Business?",
+          "year": 1948,
+          "evidence": "https://findanyfootage.com/films/what-is-business-1948",
+          "sourceUrl": "https://archive.org/details/WhatIsBu1948",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Poultryo1937",
+          "title": "Poultry on the Farm",
+          "year": 1937,
+          "evidence": "https://findanyfootage.com/films/poultry-on-the-farm-1937",
+          "sourceUrl": "https://archive.org/details/Poultryo1937",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
         }
       ]
     },
@@ -530,6 +986,78 @@
           "rightsNote": "Public domain/free-to-watch as catalogued; digital copy rights not independently established; use Archive player",
           "seed": true,
           "primaryPage": true
+        },
+        {
+          "identifier": "salome-1923-alla-nazimova-and-mitchell-lewis",
+          "title": "Salome",
+          "year": 1923,
+          "evidence": "https://archivewatch.org/item/salome-1923-alla-nazimova-and-mitchell-lewis/",
+          "sourceUrl": "https://archive.org/details/salome-1923-alla-nazimova-and-mitchell-lewis",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "four-sons_1928_202506",
+          "title": "Four Sons",
+          "year": 1928,
+          "evidence": "https://archivewatch.org/item/four-sons_1928_202506/",
+          "sourceUrl": "https://archive.org/details/four-sons_1928_202506",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "the-scarlet-letter_1927",
+          "title": "The Scarlet Letter",
+          "year": 1927,
+          "evidence": "https://archivewatch.org/item/the-scarlet-letter_1927/",
+          "sourceUrl": "https://archive.org/details/the-scarlet-letter_1927",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "hamlet-1921",
+          "title": "Hamlet",
+          "year": 1921,
+          "evidence": "https://archivewatch.org/item/hamlet-1921/",
+          "sourceUrl": "https://archive.org/details/hamlet-1921",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "the-lodger-a-story-of-the-london-fog-1927-by-alfred-hitchcock",
+          "title": "The Lodger, A Story of the London Fog by Alfred Hitchcock",
+          "year": 1927,
+          "evidence": "https://archivewatch.org/item/the-lodger-a-story-of-the-london-fog-1927-by-alfred-hitchcock/",
+          "sourceUrl": "https://archive.org/details/the-lodger-a-story-of-the-london-fog-1927-by-alfred-hitchcock",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "silent-dream-street",
+          "title": "Dream Street",
+          "year": 1921,
+          "evidence": "https://archivewatch.org/item/silent-dream-street/",
+          "sourceUrl": "https://archive.org/details/silent-dream-street",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "ella-cinders-1926-full-movie-colleen-moore",
+          "title": "Ella Cinders",
+          "year": 1926,
+          "evidence": "https://archivewatch.org/item/ella-cinders-1926-full-movie-colleen-moore/",
+          "sourceUrl": "https://archive.org/details/ella-cinders-1926-full-movie-colleen-moore",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "TheGeneral720p1926",
+          "title": "The General",
+          "year": 1926,
+          "evidence": "https://archivewatch.org/item/TheGeneral720p1926/",
+          "sourceUrl": "https://archive.org/details/TheGeneral720p1926",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
         }
       ]
     },
@@ -737,6 +1265,141 @@
           "year": 1996,
           "evidence": "https://findanyfootage.com/films/training-the-obscured-advantage-1996",
           "rightsNote": "Public domain (US Government work), as reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.27982",
+          "title": "SPACE NAVIGATION",
+          "year": 1968,
+          "evidence": "https://findanyfootage.com/films/space-navigation-1968",
+          "sourceUrl": "https://archive.org/details/gov.dod.dimoc.27982",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.ntis.ava08357vnb1",
+          "title": "How Airplanes Fly",
+          "year": 1968,
+          "evidence": "https://findanyfootage.com/films/how-airplanes-fly-1968",
+          "sourceUrl": "https://archive.org/details/gov.ntis.ava08357vnb1",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.28102",
+          "title": "CIVIL AIR PATROL - SAR MISSION COORDINATOR",
+          "year": 1972,
+          "evidence": "https://findanyfootage.com/films/civil-air-patrol-sar-mission-coordinator-1972",
+          "sourceUrl": "https://archive.org/details/gov.dod.dimoc.28102",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.26555",
+          "title": "SPACE AGE RAILROAD",
+          "year": 1969,
+          "evidence": "https://findanyfootage.com/films/space-age-railroad-1969",
+          "sourceUrl": "https://archive.org/details/gov.dod.dimoc.26555",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.24409",
+          "title": "AIR OPERATIONS IN THE ANTARCTIC",
+          "year": 1960,
+          "evidence": "https://findanyfootage.com/films/air-operations-in-the-antarctic-1960",
+          "sourceUrl": "https://archive.org/details/gov.dod.dimoc.24409",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.ntis.ava12926vnb1",
+          "title": "Cycle Logic, Cycle Safety",
+          "year": 1967,
+          "evidence": "https://findanyfootage.com/films/cycle-logic-cycle-safety-1967",
+          "sourceUrl": "https://archive.org/details/gov.ntis.ava12926vnb1",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.21579",
+          "title": "HISTORY OF FLIGHT, THE - BEGINNINGS, THE",
+          "year": 1970,
+          "evidence": "https://findanyfootage.com/films/history-of-flight-the-beginnings-the-1970",
+          "sourceUrl": "https://archive.org/details/gov.dod.dimoc.21579",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.27867",
+          "title": "TROUBLESHOOTING ELECTRIC CIRCUITS",
+          "year": 1968,
+          "evidence": "https://findanyfootage.com/films/troubleshooting-electric-circuits-1968",
+          "sourceUrl": "https://archive.org/details/gov.dod.dimoc.27867",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.26439",
+          "title": "PIONEERS OF THE VERTICAL FRONTIER -- AEROMEDICAL RESEARCH LABORATORY",
+          "year": 1967,
+          "evidence": "https://findanyfootage.com/films/pioneers-of-the-vertical-frontier-aeromedical-research-laboratory-1967",
+          "sourceUrl": "https://archive.org/details/gov.dod.dimoc.26439",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.65143",
+          "title": "TOWARD A BETTER ENVIRONMENT",
+          "year": 1971,
+          "evidence": "https://findanyfootage.com/films/toward-a-better-environment-1971",
+          "sourceUrl": "https://archive.org/details/gov.dod.dimoc.65143",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.ntis.ava04270vnb1",
+          "title": "Dimensions of Bargaining",
+          "year": 1971,
+          "evidence": "https://findanyfootage.com/films/dimensions-of-bargaining-1971",
+          "sourceUrl": "https://archive.org/details/gov.ntis.ava04270vnb1",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.26379",
+          "title": "MAN AND SPACE",
+          "year": 1963,
+          "evidence": "https://findanyfootage.com/films/man-and-space-1963",
+          "sourceUrl": "https://archive.org/details/gov.dod.dimoc.26379",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.ntis.ava07553vnb1",
+          "title": "Characteristics of Crystals",
+          "year": 1964,
+          "evidence": "https://findanyfootage.com/films/characteristics-of-crystals-1964-2",
+          "sourceUrl": "https://archive.org/details/gov.ntis.ava07553vnb1",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.30101",
+          "title": "SATELLITE METEOROLOGY - CLOUD PATTERNS",
+          "year": 1971,
+          "evidence": "https://findanyfootage.com/films/satellite-meteorology-cloud-patterns-1971",
+          "sourceUrl": "https://archive.org/details/gov.dod.dimoc.30101",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "gov.dod.dimoc.25518",
+          "title": "GREAT FLIGHT, THE",
+          "year": 1970,
+          "evidence": "https://findanyfootage.com/films/great-flight-the-1970",
+          "sourceUrl": "https://archive.org/details/gov.dod.dimoc.25518",
+          "rightsNote": "Public domain reported by catalog source",
           "seed": true
         }
       ]
@@ -990,6 +1653,87 @@
           "year": 1953,
           "evidence": "https://findanyfootage.com/films/a-is-for-atom-1953",
           "rightsNote": "Public domain reported by source",
+          "seed": true
+        },
+        {
+          "identifier": "silent-a-fantasy",
+          "title": "A Fantasy",
+          "year": 1908,
+          "evidence": "https://archivewatch.org/item/silent-a-fantasy/",
+          "sourceUrl": "https://archive.org/details/silent-a-fantasy",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "silent-the-circus",
+          "title": "The Circus",
+          "year": 1920,
+          "evidence": "https://archivewatch.org/item/silent-the-circus/",
+          "sourceUrl": "https://archive.org/details/silent-the-circus",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "silent-winsor-mccay-the-famous-cartoonist-of-the-n-y-herald-and-his-moving-comics-aka-little-nemo",
+          "title": "Little Nemo",
+          "year": 1911,
+          "evidence": "https://archivewatch.org/item/silent-winsor-mccay-the-famous-cartoonist-of-the-n-y-herald-and-his-moving-comics-aka-little-nemo/",
+          "sourceUrl": "https://archive.org/details/silent-winsor-mccay-the-famous-cartoonist-of-the-n-y-herald-and-his-moving-comics-aka-little-nemo",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "all-wet-1927",
+          "title": "All Wet",
+          "year": 1927,
+          "evidence": "https://archivewatch.org/item/all-wet-1927/",
+          "sourceUrl": "https://archive.org/details/all-wet-1927",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "silent-modeling",
+          "title": "Modeling",
+          "year": 1921,
+          "evidence": "https://archivewatch.org/item/silent-modeling/",
+          "sourceUrl": "https://archive.org/details/silent-modeling",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "alice-in-the-wooly-west-1926",
+          "title": "Alice in the Wooly West",
+          "year": 1926,
+          "evidence": "https://archivewatch.org/item/alice-in-the-wooly-west-1926/",
+          "sourceUrl": "https://archive.org/details/alice-in-the-wooly-west-1926",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "alices-wonderland-1923_202501",
+          "title": "Alice's Wonderland",
+          "year": 1923,
+          "evidence": "https://archivewatch.org/item/alices-wonderland-1923_202501/",
+          "sourceUrl": "https://archive.org/details/alices-wonderland-1923_202501",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "alices-little-parade-1926",
+          "title": "Alice's Little Parade",
+          "year": 1926,
+          "evidence": "https://archivewatch.org/item/alices-little-parade-1926/",
+          "sourceUrl": "https://archive.org/details/alices-little-parade-1926",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
+          "seed": true
+        },
+        {
+          "identifier": "1929FleischerScreenSongAfterTheBall",
+          "title": "Fleischer Screen Song \"After the Ball\"",
+          "year": 1929,
+          "evidence": "https://archivewatch.org/item/1929FleischerScreenSongAfterTheBall/",
+          "sourceUrl": "https://archive.org/details/1929FleischerScreenSongAfterTheBall",
+          "rightsNote": "Original film catalogued as public domain; digital edition rights not independently established",
           "seed": true
         }
       ]
@@ -1279,6 +2023,473 @@
           "evidence": "https://findanyfootage.com/films/san-francisco-general-strike-part-i-1934",
           "rightsNote": "Public domain",
           "seed": true
+        },
+        {
+          "identifier": "OurHomeT1954_2",
+          "title": "Our Home Town: Levittown, Pa.",
+          "year": 1954,
+          "evidence": "https://findanyfootage.com/films/our-home-town-levittown-pa-1954",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/OurHomeT1954_2"
+        },
+        {
+          "identifier": "InnerCit1958",
+          "title": "The Inner City",
+          "year": 1958,
+          "evidence": "https://findanyfootage.com/films/the-inner-city-1958",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/InnerCit1958"
+        },
+        {
+          "identifier": "DynamicA1956",
+          "title": "The Dynamic American City (Part I)",
+          "year": 1956,
+          "evidence": "https://findanyfootage.com/films/the-dynamic-american-city-part-i-1956",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/DynamicA1956"
+        },
+        {
+          "identifier": "LongStre1957",
+          "title": "The Long Street",
+          "year": 1957,
+          "evidence": "https://findanyfootage.com/films/the-long-street-1957",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/LongStre1957"
+        },
+        {
+          "identifier": "1965Para1965",
+          "title": "The 1965 Parade of Homes (Part I)",
+          "evidence": "https://findanyfootage.com/films/the-1965-parade-of-homes-part-i",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/1965Para1965"
+        },
+        {
+          "identifier": "Century21964",
+          "title": "Century 21 Calling",
+          "year": 1964,
+          "evidence": "https://findanyfootage.com/films/century-21-calling-1964",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Century21964"
+        },
+        {
+          "identifier": "DetroitC1965",
+          "title": "Detroit: City on the Move",
+          "year": 1965,
+          "evidence": "https://findanyfootage.com/films/detroit-city-on-the-move-1965",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/DetroitC1965"
+        },
+        {
+          "identifier": "colachi_home_movies_1",
+          "title": "Colaci Home Movies: Family 1952-1956 (Part I)",
+          "evidence": "https://findanyfootage.com/films/colaci-home-movies-family-1952-1956-part-i",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/colachi_home_movies_1"
+        },
+        {
+          "identifier": "Rocheste1963",
+          "title": "Rochester: A City of Quality (Part I)",
+          "year": 1963,
+          "evidence": "https://findanyfootage.com/films/rochester-a-city-of-quality-part-i-1963",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Rocheste1963"
+        },
+        {
+          "identifier": "ManhattanLan",
+          "title": "Manhattan Landmarks",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/manhattan-landmarks-1950",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/ManhattanLan"
+        },
+        {
+          "identifier": "ThirdAve1950",
+          "title": "Third Avenue El",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/third-avenue-el-1950",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/ThirdAve1950"
+        },
+        {
+          "identifier": "Greenwic1960",
+          "title": "Greenwich Village Sunday",
+          "year": 1960,
+          "evidence": "https://findanyfootage.com/films/greenwich-village-sunday-1960",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Greenwic1960"
+        },
+        {
+          "identifier": "TowersTh1957",
+          "title": "The Towers",
+          "year": 1957,
+          "evidence": "https://findanyfootage.com/films/the-towers-1957",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/TowersTh1957"
+        },
+        {
+          "identifier": "PlacetoL1948_3",
+          "title": "A Place to Live",
+          "year": 1948,
+          "evidence": "https://findanyfootage.com/films/a-place-to-live-1948-3",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/PlacetoL1948_3"
+        },
+        {
+          "identifier": "PuebloHe1950",
+          "title": "Pueblo Heritage",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/pueblo-heritage-1950",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/PuebloHe1950"
+        },
+        {
+          "identifier": "YourTown1940",
+          "title": "Your Town: A Story of America",
+          "year": 1940,
+          "evidence": "https://findanyfootage.com/films/your-town-a-story-of-america-1940",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/YourTown1940"
+        },
+        {
+          "identifier": "Miracleo1955",
+          "title": "Miracle on the Delaware",
+          "year": 1955,
+          "evidence": "https://findanyfootage.com/films/miracle-on-the-delaware-1955",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Miracleo1955"
+        },
+        {
+          "identifier": "StoryOfACity",
+          "title": "Story of a City: New York",
+          "year": 1946,
+          "evidence": "https://findanyfootage.com/films/story-of-a-city-new-york-1946",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/StoryOfACity"
+        },
+        {
+          "identifier": "ConeyIslandU",
+          "title": "Coney Island, USA",
+          "year": 1952,
+          "evidence": "https://findanyfootage.com/films/coney-island-usa-1952",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/ConeyIslandU"
+        },
+        {
+          "identifier": "BigTrain1950",
+          "title": "The Big Train (Part I)",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/the-big-train-part-i-1950",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/BigTrain1950"
+        },
+        {
+          "identifier": "AskMeDon1961",
+          "title": "Ask Me, Don't Tell Me",
+          "year": 1961,
+          "evidence": "https://findanyfootage.com/films/ask-me-don-t-tell-me-1961",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/AskMeDon1961"
+        },
+        {
+          "identifier": "HenryFor1962",
+          "title": "Henry Ford's Mirror of America (Part I)",
+          "year": 1962,
+          "evidence": "https://findanyfootage.com/films/henry-ford-s-mirror-of-america-part-i-1962",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/HenryFor1962"
+        },
+        {
+          "identifier": "GoldenGa1939_3",
+          "title": "Amateur Film: Golden Gate International Exposition",
+          "year": 1939,
+          "evidence": "https://findanyfootage.com/films/amateur-film-golden-gate-international-exposition-1939-2",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/GoldenGa1939_3"
+        },
+        {
+          "identifier": "NewOrlea1941",
+          "title": "Amateur film: New Orleans Carnival Week, February 22, 1941",
+          "evidence": "https://findanyfootage.com/films/amateur-film-new-orleans-carnival-week-february-22-1941",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/NewOrlea1941"
+        },
+        {
+          "identifier": "TravelCi1947",
+          "title": "Amateur film: \"Travel/Cities\"",
+          "year": 1947,
+          "evidence": "https://findanyfootage.com/films/amateur-film-travel-cities-1947",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/TravelCi1947"
+        },
+        {
+          "identifier": "Paradeof1941",
+          "title": "Amateur film: Parade of Krewe of Rex, New Orleans, February 25, 1941",
+          "evidence": "https://findanyfootage.com/films/amateur-film-parade-of-krewe-of-rex-new-orleans-february-25-1941",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Paradeof1941"
+        },
+        {
+          "identifier": "NewYorkW1939_2",
+          "title": "Amateur film: New York World's Fair",
+          "year": 1939,
+          "evidence": "https://findanyfootage.com/films/amateur-film-new-york-world-s-fair-1939-2",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/NewYorkW1939_2"
+        },
+        {
+          "identifier": "Colacico1940",
+          "title": "Amateur film: Colaci collection, roll 1-B",
+          "year": 1940,
+          "evidence": "https://findanyfootage.com/films/amateur-film-colaci-collection-roll-1-b-1940",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Colacico1940"
+        },
+        {
+          "identifier": "Wathenco1944",
+          "title": "Amateur film: Wathen collection: Greenwich Village, New York Snowstorm, and Coney Island",
+          "year": 1944,
+          "evidence": "https://findanyfootage.com/films/amateur-film-wathen-collection-greenwich-village-new-york-snowstorm-and-coney-1944",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Wathenco1944"
+        },
+        {
+          "identifier": "SanFranc1940",
+          "title": "Amateur film: San Francisco",
+          "year": 1940,
+          "evidence": "https://findanyfootage.com/films/amateur-film-san-francisco-1940",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/SanFranc1940"
+        },
+        {
+          "identifier": "PatheNew1936",
+          "title": "Pathe News Digest (1936, No. 2)",
+          "evidence": "https://findanyfootage.com/films/pathe-news-digest-1936-no-2",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/PatheNew1936"
+        },
+        {
+          "identifier": "PatheNew1937",
+          "title": "Pathe News Digest (1937, No. 3)",
+          "evidence": "https://findanyfootage.com/films/pathe-news-digest-1937-no-3",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/PatheNew1937"
+        },
+        {
+          "identifier": "sIvanBes1938_3",
+          "title": "Amateur films: Ivan Besse collection: Britton, South Dakota 1938-39 (Part II)",
+          "evidence": "https://findanyfootage.com/films/amateur-films-ivan-besse-collection-britton-south-dakota-1938-39-part-ii",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/sIvanBes1938_3"
+        },
+        {
+          "identifier": "Levycoll1933",
+          "title": "Amateur film: Levy collection: Middle East",
+          "year": 1933,
+          "evidence": "https://findanyfootage.com/films/amateur-film-levy-collection-middle-east-1933",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Levycoll1933"
+        },
+        {
+          "identifier": "GoldenGa1939",
+          "title": "Amateur film: Golden Gate Bridge",
+          "year": 1939,
+          "evidence": "https://findanyfootage.com/films/amateur-film-golden-gate-bridge-1939",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/GoldenGa1939"
+        },
+        {
+          "identifier": "NightRod1951",
+          "title": "Amateur film: Night Rodeo, Gallup, New Mexico, 1951",
+          "evidence": "https://findanyfootage.com/films/amateur-film-night-rodeo-gallup-new-mexico-1951",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/NightRod1951"
+        },
+        {
+          "identifier": "Summersc1941",
+          "title": "Amateur film: Summers collection: San Francisco, California, 1941 (Part I)",
+          "evidence": "https://findanyfootage.com/films/amateur-film-summers-collection-san-francisco-california-1941-part-i",
+          "rightsNote": "Public domain reported in source catalog; streamed from Internet Archive",
+          "seed": true,
+          "sourceUrl": "https://archive.org/details/Summersc1941"
+        },
+        {
+          "identifier": "ThingsPe1948",
+          "title": "The Things People Want",
+          "year": 1948,
+          "evidence": "https://findanyfootage.com/films/the-things-people-want-1948",
+          "sourceUrl": "https://archive.org/details/ThingsPe1948",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Internat1941",
+          "title": "International Moves the Browns to Sterling Street",
+          "year": 1941,
+          "evidence": "https://findanyfootage.com/films/international-moves-the-browns-to-sterling-street-1941",
+          "sourceUrl": "https://archive.org/details/Internat1941",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "PlacetoL1948_2",
+          "title": "A Place to Live",
+          "year": 1948,
+          "evidence": "https://findanyfootage.com/films/a-place-to-live-1948-2",
+          "sourceUrl": "https://archive.org/details/PlacetoL1948_2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "GoingPlaces",
+          "title": "Going Places",
+          "year": 1948,
+          "evidence": "https://findanyfootage.com/films/going-places-1948-2",
+          "sourceUrl": "https://archive.org/details/GoingPlaces",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "DeadFair1940",
+          "title": "Dead Fair",
+          "year": 1940,
+          "evidence": "https://findanyfootage.com/films/dead-fair-1940",
+          "sourceUrl": "https://archive.org/details/DeadFair1940",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Sagaofth1957",
+          "title": "Amateur film: \"Saga of the Happy Wanderers\"",
+          "year": 1957,
+          "evidence": "https://findanyfootage.com/films/amateur-film-saga-of-the-happy-wanderers-1957",
+          "sourceUrl": "https://archive.org/details/Sagaofth1957",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "ToMarket1942_2",
+          "title": "To Market, To Market (Part II)",
+          "year": 1942,
+          "evidence": "https://findanyfootage.com/films/to-market-to-market-part-ii-1942",
+          "sourceUrl": "https://archive.org/details/ToMarket1942_2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "WorldatW1942_2",
+          "title": "World at War (Part II)",
+          "year": 1942,
+          "evidence": "https://findanyfootage.com/films/world-at-war-part-ii-1942",
+          "sourceUrl": "https://archive.org/details/WorldatW1942_2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "supervisors_picnic",
+          "title": "Amateur Film - Supervisor's Picnic",
+          "evidence": "https://findanyfootage.com/films/amateur-film-supervisor-s-picnic",
+          "sourceUrl": "https://archive.org/details/supervisors_picnic",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Streetof1937",
+          "title": "Street of Memory",
+          "year": 1937,
+          "evidence": "https://findanyfootage.com/films/street-of-memory-1937",
+          "sourceUrl": "https://archive.org/details/Streetof1937",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "TheWorld23",
+          "title": "Amateur film: The World's Fair: August 1940",
+          "year": 1939,
+          "evidence": "https://findanyfootage.com/films/amateur-film-the-world-s-fair-august-1940-1939",
+          "sourceUrl": "https://archive.org/details/TheWorld23",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "PalmourS1957",
+          "title": "Palmour Street",
+          "year": 1957,
+          "evidence": "https://findanyfootage.com/films/palmour-street-1957",
+          "sourceUrl": "https://archive.org/details/PalmourS1957",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "CoffeeHo1969",
+          "title": "Coffee House Rendezvous (Part I)",
+          "year": 1969,
+          "evidence": "https://findanyfootage.com/films/coffee-house-rendezvous-part-i-1969",
+          "sourceUrl": "https://archive.org/details/CoffeeHo1969",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewNeigh1953",
+          "title": "New Neighbor",
+          "year": 1953,
+          "evidence": "https://findanyfootage.com/films/new-neighbor-1953",
+          "sourceUrl": "https://archive.org/details/NewNeigh1953",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Communic1947",
+          "title": "Communications and Our Town",
+          "year": 1947,
+          "evidence": "https://findanyfootage.com/films/communications-and-our-town-1947",
+          "sourceUrl": "https://archive.org/details/Communic1947",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "america_for_me_1",
+          "title": "America for Me (Part I)",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/america-for-me-part-i-1950",
+          "sourceUrl": "https://archive.org/details/america_for_me_1",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
         }
       ]
     },
@@ -1295,7 +2506,8 @@
           "year": 1982,
           "evidence": "https://www.youtube.com/watch?v=Eh6OaG-h6Tg",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "YYMssghKsrQ",
@@ -1305,7 +2517,8 @@
           "year": 1978,
           "evidence": "https://www.youtube.com/watch?v=YYMssghKsrQ",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "3d8-SSp0LgU",
@@ -1315,7 +2528,8 @@
           "year": 1987,
           "evidence": "https://www.youtube.com/watch?v=3d8-SSp0LgU",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "FtPuJzBBiuo",
@@ -1325,7 +2539,8 @@
           "year": 1988,
           "evidence": "https://www.youtube.com/watch?v=FtPuJzBBiuo",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "Q59CT8RnMDo",
@@ -1335,7 +2550,8 @@
           "year": 1968,
           "evidence": "https://www.youtube.com/watch?v=Q59CT8RnMDo",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "5AxtCgnCQ7c",
@@ -1345,7 +2561,8 @@
           "year": 1978,
           "evidence": "https://www.youtube.com/watch?v=5AxtCgnCQ7c",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "9FCoVpEYvzo",
@@ -1355,7 +2572,8 @@
           "year": 1983,
           "evidence": "https://www.youtube.com/watch?v=9FCoVpEYvzo",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "7BfZY65QMJg",
@@ -1365,7 +2583,8 @@
           "year": 1973,
           "evidence": "https://www.youtube.com/watch?v=7BfZY65QMJg",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "37HTMmBM2eU",
@@ -1375,7 +2594,8 @@
           "year": 1973,
           "evidence": "https://www.youtube.com/watch?v=37HTMmBM2eU",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "HK2nZhGPJx0",
@@ -1385,7 +2605,8 @@
           "year": 1972,
           "evidence": "https://www.youtube.com/watch?v=HK2nZhGPJx0",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "xOINFU0H_Vc",
@@ -1395,7 +2616,8 @@
           "year": 1972,
           "evidence": "https://www.youtube.com/watch?v=xOINFU0H_Vc",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "hvdkpiHObak",
@@ -1405,7 +2627,8 @@
           "year": 1970,
           "evidence": "https://www.youtube.com/watch?v=hvdkpiHObak",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "4nP-WmsPERI",
@@ -1415,7 +2638,8 @@
           "year": 1971,
           "evidence": "https://www.youtube.com/watch?v=4nP-WmsPERI",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "o1GvKLllyYE",
@@ -1425,7 +2649,8 @@
           "year": 1970,
           "evidence": "https://www.youtube.com/watch?v=o1GvKLllyYE",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "TTgEv67pI4k",
@@ -1435,7 +2660,8 @@
           "year": 1974,
           "evidence": "https://www.youtube.com/watch?v=TTgEv67pI4k",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "tdico3v7ZuA",
@@ -1445,7 +2671,8 @@
           "year": 1973,
           "evidence": "https://www.youtube.com/watch?v=tdico3v7ZuA",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "OOqUNoPQdfE",
@@ -1455,7 +2682,8 @@
           "year": 1974,
           "evidence": "https://www.youtube.com/watch?v=OOqUNoPQdfE",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "TZRMbwSR8cA",
@@ -1465,7 +2693,8 @@
           "year": 1971,
           "evidence": "https://www.youtube.com/watch?v=TZRMbwSR8cA",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "mXH06Ld6CJI",
@@ -1475,7 +2704,8 @@
           "year": 1982,
           "evidence": "https://www.youtube.com/watch?v=mXH06Ld6CJI",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "bkaUH1b3m4E",
@@ -1485,7 +2715,8 @@
           "year": 1976,
           "evidence": "https://www.youtube.com/watch?v=bkaUH1b3m4E",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "Hq8o9i1S0Ls",
@@ -1495,7 +2726,8 @@
           "year": 1977,
           "evidence": "https://www.youtube.com/watch?v=Hq8o9i1S0Ls",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "NQ5SjpZdW8I",
@@ -1505,7 +2737,8 @@
           "year": 1976,
           "evidence": "https://www.youtube.com/watch?v=NQ5SjpZdW8I",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "J8h-DZZpu1Y",
@@ -1515,7 +2748,8 @@
           "year": 1982,
           "evidence": "https://www.youtube.com/watch?v=J8h-DZZpu1Y",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "mTutUdcqqac",
@@ -1525,7 +2759,8 @@
           "year": 1976,
           "evidence": "https://www.youtube.com/watch?v=mTutUdcqqac",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "f0-HXSFFy7M",
@@ -1535,7 +2770,8 @@
           "year": 1982,
           "evidence": "https://www.youtube.com/watch?v=f0-HXSFFy7M",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "lLBHbt9QYFU",
@@ -1545,7 +2781,8 @@
           "year": 1975,
           "evidence": "https://www.youtube.com/watch?v=lLBHbt9QYFU",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
-          "seed": true
+          "seed": true,
+          "publisher": "BBC Studios"
         },
         {
           "identifier": "JZKID-Dl94A",
@@ -1555,11 +2792,2782 @@
           "year": 1964,
           "evidence": "https://www.youtube.com/watch?v=JZKID-Dl94A",
           "rightsNote": "Official BBC Studios YouTube release; availability may vary",
+          "seed": true,
+          "publisher": "BBC Studios"
+        },
+        {
+          "identifier": "9O-SAzb7oVg",
+          "title": "Robot",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=9O-SAzb7oVg",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "amfodEbe-5E",
+          "title": "Revenge of the Cybermen",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=amfodEbe-5E",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "YBgIJ33rZfA",
+          "title": "Logopolis",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=YBgIJ33rZfA",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "QWwdVZjANyI",
+          "title": "Paradise Towers",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=QWwdVZjANyI",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "Ps5ZZMpKvV0",
+          "title": "Delta and the Bannermen",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=Ps5ZZMpKvV0",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "RJ846VzsQ_4",
+          "title": "Warriors' Gate",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=RJ846VzsQ_4",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "4caK2lvHHFM",
+          "title": "The Keeper of Traken",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=4caK2lvHHFM",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "UvI9grcfxQU",
+          "title": "State of Decay",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=UvI9grcfxQU",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "PzROczZ2GO8",
+          "title": "The Leisure Hive",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=PzROczZ2GO8",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "0H0xdnXzoJ8",
+          "title": "The Time Meddler",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=0H0xdnXzoJ8",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "TyHcsB6qjwo",
+          "title": "The Moonbase",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=TyHcsB6qjwo",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "PIkzNEcda20",
+          "title": "The Space Museum",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=PIkzNEcda20",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        },
+        {
+          "identifier": "i1FF9Yz__48",
+          "title": "The Tenth Planet",
+          "publisher": "BBC Studios",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=i1FF9Yz__48",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Complete story"
+        }
+      ]
+    },
+    {
+      "name": "Newsreels",
+      "query": "mediatype:movies AND (subject:newsreels OR collection:universal_newsreels OR title:\"News Magazine of the Screen\")",
+      "featured": [
+        {
+          "identifier": "DetroitN1917",
+          "title": "Detroit News Newsreel",
+          "year": 1917,
+          "sourceUrl": "https://archive.org/details/DetroitN1917",
+          "evidence": "https://findanyfootage.com/films/detroit-news-newsreel-1917",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Kinogram1924",
+          "title": "Kinograms Newsreel, 1924",
+          "sourceUrl": "https://archive.org/details/Kinogram1924",
+          "evidence": "https://findanyfootage.com/films/kinograms-newsreel-1924",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Kinogramca.",
+          "title": "Kinograms Newsreel",
+          "year": 1925,
+          "sourceUrl": "https://archive.org/details/Kinogramca.",
+          "evidence": "https://findanyfootage.com/films/kinograms-newsreel-1925",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "PatheNew1936",
+          "title": "Pathe News Digest (1936, No. 2)",
+          "sourceUrl": "https://archive.org/details/PatheNew1936",
+          "evidence": "https://findanyfootage.com/films/pathe-news-digest-1936-no-2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "PatheNew1937",
+          "title": "Pathe News Digest (1937, No. 3)",
+          "sourceUrl": "https://archive.org/details/PatheNew1937",
+          "evidence": "https://findanyfootage.com/films/pathe-news-digest-1937-no-3",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "tmp_05001",
+          "title": "Universal-International Newsreel",
+          "year": 1964,
+          "sourceUrl": "https://archive.org/details/tmp_05001",
+          "evidence": "https://findanyfootage.com/films/universal-international-newsreel-1964",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1952",
+          "title": "News Magazine of the Screen",
+          "year": 1952,
+          "sourceUrl": "https://archive.org/details/NewsMaga1952",
+          "evidence": "https://findanyfootage.com/films/news-magazine-of-the-screen-1952",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1957",
+          "title": "The News Magazine of the Screen",
+          "year": 1957,
+          "sourceUrl": "https://archive.org/details/NewsMaga1957",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-1957",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1951_2",
+          "title": "The News Magazine of the Screen",
+          "year": 1951,
+          "sourceUrl": "https://archive.org/details/NewsMaga1951_2",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-1951",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1951",
+          "title": "News Magazine of the Screen, January 1951",
+          "sourceUrl": "https://archive.org/details/NewsMaga1951",
+          "evidence": "https://findanyfootage.com/films/news-magazine-of-the-screen-january-1951",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1950_5",
+          "title": "News Magazine of the Screen, November 1950",
+          "sourceUrl": "https://archive.org/details/NewsMaga1950_5",
+          "evidence": "https://findanyfootage.com/films/news-magazine-of-the-screen-november-1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "news_parade_of_1945",
+          "title": "News Parade of 1945",
+          "sourceUrl": "https://archive.org/details/news_parade_of_1945",
+          "evidence": "https://findanyfootage.com/films/news-parade-of-1945",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1952_2",
+          "title": "News Magazine of the Screen, March",
+          "year": 1952,
+          "sourceUrl": "https://archive.org/details/NewsMaga1952_2",
+          "evidence": "https://findanyfootage.com/films/news-magazine-of-the-screen-march-1952",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1950_3",
+          "title": "News Magazine of the Screen, December 1950 (Part I)",
+          "sourceUrl": "https://archive.org/details/NewsMaga1950_3",
+          "evidence": "https://findanyfootage.com/films/news-magazine-of-the-screen-december-1950-part-i",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1950",
+          "title": "News Magazine of the Screen, April",
+          "year": 1950,
+          "sourceUrl": "https://archive.org/details/NewsMaga1950",
+          "evidence": "https://findanyfootage.com/films/news-magazine-of-the-screen-april-1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1950_6",
+          "title": "News Magazine of the Screen, October 1950",
+          "sourceUrl": "https://archive.org/details/NewsMaga1950_6",
+          "evidence": "https://findanyfootage.com/films/news-magazine-of-the-screen-october-1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "us_news_review_issue_5",
+          "title": "U.S. News Review: Issue 5",
+          "sourceUrl": "https://archive.org/details/us_news_review_issue_5",
+          "evidence": "https://findanyfootage.com/films/u-s-news-review-issue-5",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1950_4",
+          "title": "News Magazine of the Screen, December 1950 (Part II)",
+          "sourceUrl": "https://archive.org/details/NewsMaga1950_4",
+          "evidence": "https://findanyfootage.com/films/news-magazine-of-the-screen-december-1950-part-ii",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsThrillsO",
+          "title": "News Thrills Of 1940",
+          "sourceUrl": "https://archive.org/details/NewsThrillsO",
+          "evidence": "https://findanyfootage.com/films/news-thrills-of-1940",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "PatheNew1955",
+          "title": "Pathe News: Goodman Lumber Fire",
+          "year": 1949,
+          "sourceUrl": "https://archive.org/details/PatheNew1955",
+          "evidence": "https://findanyfootage.com/films/pathe-news-goodman-lumber-fire-1949",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga00",
+          "title": "The News Magazine of the Screen (Vol. 1, Issue 6)",
+          "year": 1951,
+          "sourceUrl": "https://archive.org/details/NewsMaga00",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-1-issue-6-1951",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1950_2",
+          "title": "News Magazine of the Screen: Atomic Energy",
+          "year": 1950,
+          "sourceUrl": "https://archive.org/details/NewsMaga1950_2",
+          "evidence": "https://findanyfootage.com/films/news-magazine-of-the-screen-atomic-energy-1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga_6",
+          "title": "The News Magazine of the Screen (Vol. 7, Issue 1)",
+          "year": 1956,
+          "sourceUrl": "https://archive.org/details/NewsMaga_6",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-7-issue-1-1956",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga00_3",
+          "title": "The News Magazine of the Screen (Vol. 4, Issue 2)",
+          "year": 1953,
+          "sourceUrl": "https://archive.org/details/NewsMaga00_3",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-4-issue-2-1953",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga_4",
+          "title": "The News Magazine of the Screen (Vol. 4, Issue 4)",
+          "year": 1953,
+          "sourceUrl": "https://archive.org/details/NewsMaga_4",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-4-issue-4-1953",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga00_6",
+          "title": "The News Magazine of the Screen (Vol. 7, Issue 2)",
+          "year": 1956,
+          "sourceUrl": "https://archive.org/details/NewsMaga00_6",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-7-issue-2-1956",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga1957_2",
+          "title": "The News Magazine of the Screen (Vol. 7, Issue 5)",
+          "year": 1957,
+          "sourceUrl": "https://archive.org/details/NewsMaga1957_2",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-7-issue-5-1957",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga_3",
+          "title": "The News Magazine of the Screen (Vol. 2, Issue 6)",
+          "year": 1952,
+          "sourceUrl": "https://archive.org/details/NewsMaga_3",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-2-issue-6-1952",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga_5",
+          "title": "The News Magazine of the Screen (Vol. 5, Issue 10; Summer Review 1955)",
+          "sourceUrl": "https://archive.org/details/NewsMaga_5",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-5-issue-10-summer-review-1955",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga00_2",
+          "title": "The News Magazine of the Screen (Vol. 2, Issue 9)",
+          "year": 1952,
+          "sourceUrl": "https://archive.org/details/NewsMaga00_2",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-2-issue-9-1952",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga00_5",
+          "title": "The News Magazine of the Screen (Vol. 4, Issue 9)",
+          "year": 1954,
+          "sourceUrl": "https://archive.org/details/NewsMaga00_5",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-4-issue-9-1954",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga00_9",
+          "title": "The News Magazine of the Screen (Vol. 7, Issue 6)",
+          "year": 1957,
+          "sourceUrl": "https://archive.org/details/NewsMaga00_9",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-7-issue-6-1957",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga00_7",
+          "title": "The News Magazine of the Screen (Vol. 7, Issue 3)",
+          "year": 1956,
+          "sourceUrl": "https://archive.org/details/NewsMaga00_7",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-7-issue-3-1956",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "USNewsRe00",
+          "title": "U.S. News Review, Issue No. 3",
+          "year": 1942,
+          "sourceUrl": "https://archive.org/details/USNewsRe00",
+          "evidence": "https://findanyfootage.com/films/u-s-news-review-issue-no-3-1942",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NewsMaga00_8",
+          "title": "The News Magazine of the Screen (Vol. 7, Issue 4)",
+          "year": 1956,
+          "sourceUrl": "https://archive.org/details/NewsMaga00_8",
+          "evidence": "https://findanyfootage.com/films/the-news-magazine-of-the-screen-vol-7-issue-4-1956",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1938_2",
+          "title": "Chevrolet Leader News (Vol. 4, No. 3)",
+          "year": 1938,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-4-no-3-1938",
+          "sourceUrl": "https://archive.org/details/Chevrole1938_2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1935_2",
+          "title": "Chevrolet Leader News (Vol. 1, No. 2)",
+          "year": 1935,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-1-no-2-1935",
+          "sourceUrl": "https://archive.org/details/Chevrole1935_2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1935",
+          "title": "Chevrolet Leader News (Vol. 1, No. 1)",
+          "year": 1935,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-1-no-1-1935",
+          "sourceUrl": "https://archive.org/details/Chevrole1935",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "SpotNews1937",
+          "title": "Spot News",
+          "year": 1937,
+          "evidence": "https://findanyfootage.com/films/spot-news-1937",
+          "sourceUrl": "https://archive.org/details/SpotNews1937",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1938",
+          "title": "Chevrolet Leader News (Vol. 4, No. 1)",
+          "year": 1938,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-4-no-1-1938",
+          "sourceUrl": "https://archive.org/details/Chevrole1938",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1936",
+          "title": "Chevrolet Leader News (Vol. 2, No. 1)",
+          "year": 1936,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-2-no-1-1936",
+          "sourceUrl": "https://archive.org/details/Chevrole1936",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "general_motors_news_parade",
+          "title": "General Motors News Parade",
+          "evidence": "https://findanyfootage.com/films/general-motors-news-parade",
+          "sourceUrl": "https://archive.org/details/general_motors_news_parade",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1936_2",
+          "title": "Chevrolet Leader News (Vol. 2, No. 2)",
+          "year": 1936,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-2-no-2-1936",
+          "sourceUrl": "https://archive.org/details/Chevrole1936_2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1939",
+          "title": "Chevrolet Leader News (Vol. 4, No. 2)",
+          "year": 1939,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-4-no-2-1939",
+          "sourceUrl": "https://archive.org/details/Chevrole1939",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1936_3",
+          "title": "Chevrolet Leader News (Vol. 2, No. 3)",
+          "year": 1936,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-2-no-3-1936",
+          "sourceUrl": "https://archive.org/details/Chevrole1936_3",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1936_4",
+          "title": "Chevrolet Leader News (Vol. 2, No. 4)",
+          "year": 1936,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-2-no-4-1936",
+          "sourceUrl": "https://archive.org/details/Chevrole1936_4",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1937_2",
+          "title": "Chevrolet Leader News (Vol. 3, No. 2)",
+          "year": 1937,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-3-no-2-1937",
+          "sourceUrl": "https://archive.org/details/Chevrole1937_2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1937_4",
+          "title": "Chevrolet Leader News (Vol. 3, No. 4)",
+          "year": 1937,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-3-no-4-1937",
+          "sourceUrl": "https://archive.org/details/Chevrole1937_4",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1935_3",
+          "title": "Chevrolet Leader News (Vol. 1, No. 3)",
+          "year": 1935,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-1-no-3-1935",
+          "sourceUrl": "https://archive.org/details/Chevrole1935_3",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1937_3",
+          "title": "Chevrolet Leader News (Vol. 3, No. 3)",
+          "year": 1937,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-3-no-3-1937",
+          "sourceUrl": "https://archive.org/details/Chevrole1937_3",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1937",
+          "title": "Chevrolet Leader News (Vol. 3, No. 1)",
+          "year": 1937,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-3-no-1-1937",
+          "sourceUrl": "https://archive.org/details/Chevrole1937",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Chevrole1939_3",
+          "title": "Chevrolet Leader News (Vol. 5, No. 2)",
+          "year": 1939,
+          "evidence": "https://findanyfootage.com/films/chevrolet-leader-news-vol-5-no-2-1939",
+          "sourceUrl": "https://archive.org/details/Chevrole1939_3",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "SanFranc1934_2",
+          "title": "San Francisco General Strike (Part II)",
+          "year": 1934,
+          "evidence": "https://findanyfootage.com/films/san-francisco-general-strike-part-ii-1934",
+          "sourceUrl": "https://archive.org/details/SanFranc1934_2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "BetterHo1935",
+          "title": "Better Housing News Flashes (No. 7)",
+          "year": 1935,
+          "evidence": "https://findanyfootage.com/films/better-housing-news-flashes-no-7-1935",
+          "sourceUrl": "https://archive.org/details/BetterHo1935",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Movieton1942",
+          "title": "Movietone News: \"The Star-Spangled Banner\" (Version I)",
+          "year": 1942,
+          "evidence": "https://findanyfootage.com/films/movietone-news-the-star-spangled-banner-version-i-1942",
+          "sourceUrl": "https://archive.org/details/Movieton1942",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Movieton1944",
+          "title": "Movietone News: \"The Star-Spangled Banner\" (Version II)",
+          "year": 1944,
+          "evidence": "https://findanyfootage.com/films/movietone-news-the-star-spangled-banner-version-ii-1944",
+          "sourceUrl": "https://archive.org/details/Movieton1944",
+          "rightsNote": "Public domain reported by catalog source",
           "seed": true
         }
       ]
+    },
+    {
+      "name": "Documentaries",
+      "query": "mediatype:movies AND (subject:documentary OR subject:documentaries OR collection:documentary_films)",
+      "featured": [
+        {
+          "identifier": "ValleyTo1940",
+          "title": "Valley Town",
+          "year": 1940,
+          "sourceUrl": "https://archive.org/details/ValleyTo1940",
+          "evidence": "https://findanyfootage.com/films/valley-town-1940",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "TownThe1945",
+          "title": "The Town",
+          "year": 1945,
+          "sourceUrl": "https://archive.org/details/TownThe1945",
+          "evidence": "https://findanyfootage.com/films/the-town-1945",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "InnerCit1958",
+          "title": "The Inner City",
+          "year": 1958,
+          "sourceUrl": "https://archive.org/details/InnerCit1958",
+          "evidence": "https://findanyfootage.com/films/the-inner-city-1958",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "RoundTri1952",
+          "title": "Round Trip: The USA in World Trade",
+          "year": 1952,
+          "sourceUrl": "https://archive.org/details/RoundTri1952",
+          "evidence": "https://findanyfootage.com/films/round-trip-the-usa-in-world-trade-1952",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Pearloft1955",
+          "title": "Pearl of the Orient",
+          "year": 1955,
+          "sourceUrl": "https://archive.org/details/Pearloft1955",
+          "evidence": "https://findanyfootage.com/films/pearl-of-the-orient-1955",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "RoadstoR1950_2",
+          "title": "Roads to Romance: The Santa Cruz Trail and Land of the Giant Cactus",
+          "year": 1950,
+          "sourceUrl": "https://archive.org/details/RoadstoR1950_2",
+          "evidence": "https://findanyfootage.com/films/roads-to-romance-the-santa-cruz-trail-and-land-of-the-giant-cactus-1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Wherethe1959",
+          "title": "Where the Mountains Meet the Sea (Part I)",
+          "year": 1959,
+          "sourceUrl": "https://archive.org/details/Wherethe1959",
+          "evidence": "https://findanyfootage.com/films/where-the-mountains-meet-the-sea-part-i-1959",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "SilentWa1945",
+          "title": "The Silent War: Colombia's Fight Against Yellow Fever",
+          "year": 1945,
+          "sourceUrl": "https://archive.org/details/SilentWa1945",
+          "evidence": "https://findanyfootage.com/films/the-silent-war-colombia-s-fight-against-yellow-fever-1945",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "ShockTro1938",
+          "title": "Shock Troops of Disaster: The Story of the New England Hurricane",
+          "year": 1938,
+          "sourceUrl": "https://archive.org/details/ShockTro1938",
+          "evidence": "https://findanyfootage.com/films/shock-troops-of-disaster-the-story-of-the-new-england-hurricane-1938",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "ItTakesE1951",
+          "title": "It Takes Everybody to Build This Land",
+          "year": 1951,
+          "sourceUrl": "https://archive.org/details/ItTakesE1951",
+          "evidence": "https://findanyfootage.com/films/it-takes-everybody-to-build-this-land-1951",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Aroundth1940",
+          "title": "Around the World in New York",
+          "year": 1940,
+          "sourceUrl": "https://archive.org/details/Aroundth1940",
+          "evidence": "https://findanyfootage.com/films/around-the-world-in-new-york-1940",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Plantati1950",
+          "title": "The Plantation System in Southern Life",
+          "year": 1950,
+          "sourceUrl": "https://archive.org/details/Plantati1950",
+          "evidence": "https://findanyfootage.com/films/the-plantation-system-in-southern-life-1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Housingi1943",
+          "title": "Housing in Chile: One Government's Plan to Provide Better Homes",
+          "year": 1943,
+          "sourceUrl": "https://archive.org/details/Housingi1943",
+          "evidence": "https://findanyfootage.com/films/housing-in-chile-one-government-s-plan-to-provide-better-homes-1943",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Forestry1946",
+          "title": "Forestry and Forest Industries",
+          "year": 1946,
+          "sourceUrl": "https://archive.org/details/Forestry1946",
+          "evidence": "https://findanyfootage.com/films/forestry-and-forest-industries-1946",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "LongStre1957",
+          "title": "The Long Street",
+          "year": 1957,
+          "sourceUrl": "https://archive.org/details/LongStre1957",
+          "evidence": "https://findanyfootage.com/films/the-long-street-1957",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "FromtheG1954",
+          "title": "From the Ground Up",
+          "year": 1954,
+          "sourceUrl": "https://archive.org/details/FromtheG1954",
+          "evidence": "https://findanyfootage.com/films/from-the-ground-up-1954",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "RoadtoBe1959",
+          "title": "The Road to Better Living",
+          "year": 1959,
+          "sourceUrl": "https://archive.org/details/RoadtoBe1959",
+          "evidence": "https://findanyfootage.com/films/the-road-to-better-living-1959",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "PostwarG",
+          "title": "Postwar Germany: 28 Months After V-E Day (Part I)",
+          "year": 1947,
+          "sourceUrl": "https://archive.org/details/PostwarG",
+          "evidence": "https://findanyfootage.com/films/postwar-germany-28-months-after-v-e-day-part-i-1947",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "american_road_1",
+          "title": "The American Road (Part I)",
+          "year": 1953,
+          "sourceUrl": "https://archive.org/details/american_road_1",
+          "evidence": "https://findanyfootage.com/films/the-american-road-part-i-1953",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Journeyt1967",
+          "title": "Journey through a Day",
+          "year": 1967,
+          "sourceUrl": "https://archive.org/details/Journeyt1967",
+          "evidence": "https://findanyfootage.com/films/journey-through-a-day-1967",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "YourTown1940",
+          "title": "Your Town: A Story of America",
+          "year": 1940,
+          "sourceUrl": "https://archive.org/details/YourTown1940",
+          "evidence": "https://findanyfootage.com/films/your-town-a-story-of-america-1940",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Communit1959",
+          "title": "Community Growth: Crisis and Challenge",
+          "year": 1959,
+          "sourceUrl": "https://archive.org/details/Communit1959",
+          "evidence": "https://findanyfootage.com/films/community-growth-crisis-and-challenge-1959",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Wherethe1959_2",
+          "title": "Where the Mountains Meet the Sea (Part II)",
+          "year": 1959,
+          "sourceUrl": "https://archive.org/details/Wherethe1959_2",
+          "evidence": "https://findanyfootage.com/films/where-the-mountains-meet-the-sea-part-ii-1959",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Townandt1950",
+          "title": "The Town and the Telephone",
+          "year": 1950,
+          "sourceUrl": "https://archive.org/details/Townandt1950",
+          "evidence": "https://findanyfootage.com/films/the-town-and-the-telephone-1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "WorldThr1957",
+          "title": "The World Through Stamps: The Stories Behind Postage Stamps",
+          "year": 1957,
+          "sourceUrl": "https://archive.org/details/WorldThr1957",
+          "evidence": "https://findanyfootage.com/films/the-world-through-stamps-the-stories-behind-postage-stamps-1957",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "OurShrin1946",
+          "title": "Our Shrinking World",
+          "year": 1946,
+          "sourceUrl": "https://archive.org/details/OurShrin1946",
+          "evidence": "https://findanyfootage.com/films/our-shrinking-world-1946",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "BigTrain1955",
+          "title": "Big Trains Rolling",
+          "year": 1955,
+          "sourceUrl": "https://archive.org/details/BigTrain1955",
+          "evidence": "https://findanyfootage.com/films/big-trains-rolling-1955",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "autobiography_of_a_jeep",
+          "title": "Autobiography of a Jeep",
+          "year": 1943,
+          "sourceUrl": "https://archive.org/details/autobiography_of_a_jeep",
+          "evidence": "https://findanyfootage.com/films/autobiography-of-a-jeep-1943",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "LaborOfThyHa",
+          "title": "Labor of Thy Hands",
+          "year": 1950,
+          "sourceUrl": "https://archive.org/details/LaborOfThyHa",
+          "evidence": "https://findanyfootage.com/films/labor-of-thy-hands-1950",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "WhenWork1943",
+          "title": "When Work Is Done",
+          "year": 1943,
+          "sourceUrl": "https://archive.org/details/WhenWork1943",
+          "evidence": "https://findanyfootage.com/films/when-work-is-done-1943",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Flyingth1937",
+          "title": "Flying the Lindbergh Trail (Part I)",
+          "year": 1937,
+          "evidence": "https://findanyfootage.com/films/flying-the-lindbergh-trail-part-i-1937",
+          "sourceUrl": "https://archive.org/details/Flyingth1937",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "NaturesC1930",
+          "title": "Nature's Cameo: Bryce Canyon National Park",
+          "year": 1930,
+          "evidence": "https://findanyfootage.com/films/nature-s-cameo-bryce-canyon-national-park-1930",
+          "sourceUrl": "https://archive.org/details/NaturesC1930",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "UsCustomsSaf",
+          "title": "The U.S. Customs Safeguards Our Foreign Trade",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/the-u-s-customs-safeguards-our-foreign-trade-1950",
+          "sourceUrl": "https://archive.org/details/UsCustomsSaf",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "GasolineForE",
+          "title": "Gasoline For Everybody",
+          "year": 1944,
+          "evidence": "https://findanyfootage.com/films/gasoline-for-everybody-1944",
+          "sourceUrl": "https://archive.org/details/GasolineForE",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "papermans_paper",
+          "title": "Industry on Parade: Paperman's Paper, Ink Inc., Use and Discard",
+          "evidence": "https://findanyfootage.com/films/industry-on-parade-paperman-s-paper-ink-inc-use-and-discard",
+          "sourceUrl": "https://archive.org/details/papermans_paper",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "ParkCons1938",
+          "title": "Park Conscious",
+          "year": 1938,
+          "evidence": "https://findanyfootage.com/films/park-conscious-1938",
+          "sourceUrl": "https://archive.org/details/ParkCons1938",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "ThisIsth1957",
+          "title": "This Is the Dairy Industry",
+          "year": 1957,
+          "evidence": "https://findanyfootage.com/films/this-is-the-dairy-industry-1957",
+          "sourceUrl": "https://archive.org/details/ThisIsth1957",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "how_our_country_grew",
+          "title": "How Our Country Grew",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/how-our-country-grew-1950",
+          "sourceUrl": "https://archive.org/details/how_our_country_grew",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "ThisIsMy1940",
+          "title": "This Is My Railroad (Part I)",
+          "year": 1940,
+          "evidence": "https://findanyfootage.com/films/this-is-my-railroad-part-i-1940",
+          "sourceUrl": "https://archive.org/details/ThisIsMy1940",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "GuardiansOfO",
+          "title": "Guardians Of Our Country's Health",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/guardians-of-our-country-s-health-1950",
+          "sourceUrl": "https://archive.org/details/GuardiansOfO",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "GreaterG1953",
+          "title": "The Greater Goal: Human Dividends from American Industry",
+          "year": 1953,
+          "evidence": "https://findanyfootage.com/films/the-greater-goal-human-dividends-from-american-industry-1953",
+          "sourceUrl": "https://archive.org/details/GreaterG1953",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Introduc1951",
+          "title": "Introduction to Foreign Trade",
+          "year": 1951,
+          "evidence": "https://findanyfootage.com/films/introduction-to-foreign-trade-1951",
+          "sourceUrl": "https://archive.org/details/Introduc1951",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "america_for_me_2",
+          "title": "America for Me (Part II)",
+          "year": 1950,
+          "evidence": "https://findanyfootage.com/films/america-for-me-part-ii-1950",
+          "sourceUrl": "https://archive.org/details/america_for_me_2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "Flyingth1937_2",
+          "title": "Flying the Lindbergh Trail (Part II)",
+          "year": 1937,
+          "evidence": "https://findanyfootage.com/films/flying-the-lindbergh-trail-part-ii-1937",
+          "sourceUrl": "https://archive.org/details/Flyingth1937_2",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "GermanyA1958",
+          "title": "Germany: A Family of the Industrial Ruhr",
+          "year": 1958,
+          "evidence": "https://findanyfootage.com/films/germany-a-family-of-the-industrial-ruhr-1958",
+          "sourceUrl": "https://archive.org/details/GermanyA1958",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        },
+        {
+          "identifier": "WheelsAc1936_3",
+          "title": "Wheels Across Africa (Part III)",
+          "year": 1936,
+          "evidence": "https://findanyfootage.com/films/wheels-across-africa-part-iii-1936",
+          "sourceUrl": "https://archive.org/details/WheelsAc1936_3",
+          "rightsNote": "Public domain reported by catalog source",
+          "seed": true
+        }
+      ]
+    },
+    {
+      "name": "Palestine",
+      "query": "official-youtube-palestine",
+      "featured": [
+        {
+          "identifier": "Gyu7jFnj9Nw",
+          "title": "Jerusalem (1920-1939)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=Gyu7jFnj9Nw",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "yLI30Sd3goY",
+          "title": "The City Of A Week (1930)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=yLI30Sd3goY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1930
+        },
+        {
+          "identifier": "3-qMO4hk0aQ",
+          "title": "In Palestine Today (1938)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=3-qMO4hk0aQ",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1938
+        },
+        {
+          "identifier": "39W3oCzw4SQ",
+          "title": "Palestine Today - Back To The Land (1939)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=39W3oCzw4SQ",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1939
+        },
+        {
+          "identifier": "NUDaLuwUiX8",
+          "title": "Palestine Today - Colonisation (1939)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=NUDaLuwUiX8",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1939
+        },
+        {
+          "identifier": "j-2JbmE_dfo",
+          "title": "Jerusalem (1940)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=j-2JbmE_dfo",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1940
+        },
+        {
+          "identifier": "8W2wRhv6pzw",
+          "title": "Palm Sunday In Jerusalem (1940)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=8W2wRhv6pzw",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1940
+        },
+        {
+          "identifier": "wWO45bbc06o",
+          "title": "Palestine 1946 Scenes (1946)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=wWO45bbc06o",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1946
+        },
+        {
+          "identifier": "LdZjpenkLj0",
+          "title": "Palestine Today (1947)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=LdZjpenkLj0",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1947
+        },
+        {
+          "identifier": "KJSGOKGt9-c",
+          "title": "Palestine 1946 (1946)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=KJSGOKGt9-c",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1946
+        },
+        {
+          "identifier": "j5xMXmUMAyE",
+          "title": "Palestine (1948)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=j5xMXmUMAyE",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1948
+        },
+        {
+          "identifier": "At9Xa0DQalg",
+          "title": "Palestine (1949)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=At9Xa0DQalg",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1949
+        },
+        {
+          "identifier": "Mpo3dVp22Os",
+          "title": "Palestine Story (1948)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=Mpo3dVp22Os",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1948
+        },
+        {
+          "identifier": "HvaepIA502U",
+          "title": "Palestine Story (1948)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=HvaepIA502U",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1948
+        },
+        {
+          "identifier": "-v6D5p7abx0",
+          "title": "Palestine: Scenes & Jewish Leaders (1946)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=-v6D5p7abx0",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1946
+        },
+        {
+          "identifier": "3eQ9FRKTqXM",
+          "title": "The Drama Of Palestine (1948)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=3eQ9FRKTqXM",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1948
+        },
+        {
+          "identifier": "ZYTmR83inHs",
+          "title": "Palestine / Jerusalem Security (1946)",
+          "publisher": "British Pathé",
+          "evidence": "https://www.youtube.com/watch?v=ZYTmR83inHs",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage",
+          "year": 1946
+        },
+        {
+          "identifier": "0DS47mOFJVA",
+          "title": "SYND 15 8 76 TEL AL ZAATAR  REFUGEE PRESS CONFERENCE",
+          "publisher": "AP Archive",
+          "evidence": "https://www.youtube.com/watch?v=0DS47mOFJVA",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "bybs_7arORI",
+          "title": "Palestine: History, Israel: Hawks And Doves (B)",
+          "publisher": "AP Archive",
+          "evidence": "https://www.youtube.com/watch?v=bybs_7arORI",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "d4F_OYKPmhw",
+          "title": "MIDDLE EAST: PEACE TALKS CENTERED ON PALESTINIAN REFUGEES",
+          "publisher": "AP Archive",
+          "evidence": "https://www.youtube.com/watch?v=d4F_OYKPmhw",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "Pw92rD6dRDo",
+          "title": "ROVING REPORT 8536A: LEBANON: PALESTINIANS - THE CAMP WAR LEGACY",
+          "publisher": "AP Archive",
+          "evidence": "https://www.youtube.com/watch?v=Pw92rD6dRDo",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "lPwUWBxCja8",
+          "title": "Palestinians - The Camp War Legacy (A)",
+          "publisher": "AP Archive",
+          "evidence": "https://www.youtube.com/watch?v=lPwUWBxCja8",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "O4d7YZ2KU-I",
+          "title": "\" THE PALESTINIAN PEOPLE DO HAVE RIGHTS \"  1978 UNITED NATIONS HUMAN RIGHTS DOCUMENTARY R1 SM10215a",
+          "publisher": "PeriscopeFilm",
+          "evidence": "https://www.youtube.com/watch?v=O4d7YZ2KU-I",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "URUVpiaNtoY",
+          "title": "World Refugee Day | Palestine Refugees journey in the Historic UNRWA Film and Photo Archive",
+          "publisher": "unrwa",
+          "evidence": "https://www.youtube.com/watch?v=URUVpiaNtoY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "ClJ4iiQnv0I",
+          "title": "UNRWA schools in 1950 and 1967_ مدارس الأونروا في 1950 و 1967",
+          "publisher": "unrwa",
+          "evidence": "https://www.youtube.com/watch?v=ClJ4iiQnv0I",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "gRf0rhu2H7o",
+          "title": "Palestine Refugees and UNRWA: A History of Displacement, Dispossession and Hope",
+          "publisher": "unrwa",
+          "evidence": "https://www.youtube.com/watch?v=gRf0rhu2H7o",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "sqoCsoXS-wM",
+          "title": "West Bank",
+          "publisher": "AP Archive",
+          "evidence": "https://www.youtube.com/watch?v=sqoCsoXS-wM",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "iUYwaEVQmtY",
+          "title": "West Bank: Shabab",
+          "publisher": "AP Archive",
+          "evidence": "https://www.youtube.com/watch?v=iUYwaEVQmtY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "1uoZCx4s508",
+          "title": "SYND 2/09/69  PALESTINE LIBERATION ORGANISATION MEETING IN CAIRO",
+          "publisher": "AP Archive",
+          "evidence": "https://www.youtube.com/watch?v=1uoZCx4s508",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "9uLzTnUKpxc",
+          "title": "Bethlehem (1946)",
+          "publisher": "British Pathé",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=9uLzTnUKpxc",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Archival footage",
+          "year": 1946
+        },
+        {
+          "identifier": "k6i7WWy08D8",
+          "title": "Oranges For Britain  (1944)",
+          "publisher": "British Pathé",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=k6i7WWy08D8",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Archival footage",
+          "year": 1944
+        },
+        {
+          "identifier": "vSwCPbxHRYE",
+          "title": "Jaffa Sends Us Oranges (1946)",
+          "publisher": "British Pathé",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=vSwCPbxHRYE",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Archival footage",
+          "year": 1946
+        },
+        {
+          "identifier": "EWCl9JT128A",
+          "title": "Road to Baqa'a",
+          "publisher": "unrwa",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=EWCl9JT128A",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "o6itZqTvZ_A",
+          "title": "First Pictures Of Palestine Aka First Pictures From Palestine (1929)",
+          "publisher": "British Pathé",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=o6itZqTvZ_A",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Archival footage",
+          "year": 1929
+        },
+        {
+          "identifier": "6ip7Z_Vr4mY",
+          "title": "In Palestine Today - Tel Aviv (1939)",
+          "publisher": "British Pathé",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=6ip7Z_Vr4mY",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Archival footage",
+          "year": 1939
+        },
+        {
+          "identifier": "c3zkSzYJ7Rc",
+          "title": "RR9428/A - GAZA/JERICHO: ARAFAT RETURNS",
+          "publisher": "AP Archive",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=c3zkSzYJ7Rc",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "mPtxd9BcahA",
+          "title": "Occupied Territories - Palestinian Police Move In",
+          "publisher": "AP Archive",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=mPtxd9BcahA",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "Vdq8vNtuKRA",
+          "title": "Gaza/Jericho - Christopher In Jericho/Gaza Pullout",
+          "publisher": "AP Archive",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=Vdq8vNtuKRA",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "FX6jpvg58pY",
+          "title": "Gaza - Arafat Visiting A Prison In Gaza City",
+          "publisher": "AP Archive",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=FX6jpvg58pY",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Archival footage"
+        },
+        {
+          "identifier": "KpuWbE6cpGs",
+          "title": "GAZA: YASSER ARAFAT FIGHTS TO SAVE PEACE PROCESS WITH ISRAEL",
+          "publisher": "AP Archive",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=KpuWbE6cpGs",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Archival footage"
+        }
+      ],
+      "provider": "youtube"
+    },
+    {
+      "name": "Star Trek",
+      "query": "official-youtube-star-trek",
+      "featured": [
+        {
+          "identifier": "ta_cFhCbXdw",
+          "title": "Spock & Sulu Rescue Captain Kirk from the 1960s | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=ta_cFhCbXdw",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "lbcynBfN7jg",
+          "title": "Memorable Creatures of the Final Frontier | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=lbcynBfN7jg",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "GfMLqwO5gl0",
+          "title": "Slingshot Around the Sun to Escape 1967 | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=GfMLqwO5gl0",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "DLl7Y8DMUcQ",
+          "title": "Star Trek | Iconic Captain Kirk Moments (William Shatner)",
+          "publisher": "Paramount Plus",
+          "evidence": "https://www.youtube.com/watch?v=DLl7Y8DMUcQ",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "MvVL7I2gJ9w",
+          "title": "Sing-A-Long With Uhura | Star Trek: The Original Series",
+          "publisher": "Paramount Plus",
+          "evidence": "https://www.youtube.com/watch?v=MvVL7I2gJ9w",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "7CgLPaRTCkU",
+          "title": "Star Trek: The Next Generation | Lt. Barclay's Spider Transformation (S7, E19)",
+          "publisher": "Paramount Plus",
+          "evidence": "https://www.youtube.com/watch?v=7CgLPaRTCkU",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "prOP_4y-gFM",
+          "title": "Spock's Most Logical & Iconic Moments in Star Trek History | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=prOP_4y-gFM",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "Ub7SQdtra0I",
+          "title": "5 Moments That Made Captain Kirk a Legend | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=Ub7SQdtra0I",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "f9qyVjMdB9g",
+          "title": "Moments That Made Data Unforgettable | Star Trek: The Next Generation",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=f9qyVjMdB9g",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "xEm-6lYMgCI",
+          "title": "Saved By Spock's Mind Meld | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=xEm-6lYMgCI",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "mbf8izD_tRU",
+          "title": "Captain Kirk Captured by Aliens at Hyper-Speed | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=mbf8izD_tRU",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "moM5sdbPM54",
+          "title": "Kirk Calls Trelane's Bluff in Their Climactic Duel | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=moM5sdbPM54",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "S-S4JpRkvUE",
+          "title": "Kirk & Spock Contract the Virus | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=S-S4JpRkvUE",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "OouZW_A_M_0",
+          "title": "Star Trek: The Next Generation - I'm Stuck",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=OouZW_A_M_0",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "vjuQRCG_sUw",
+          "title": "Are Data’s Experiences Real or AI? | Star Trek: The Next Generation",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=vjuQRCG_sUw",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "7kPbjhlDXdg",
+          "title": "Bride of Chaotica! | Star Trek: Voyager",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=7kPbjhlDXdg",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "Tv8D9UyegNs",
+          "title": "Captain Janeway Must Self-Destruct the Voyager | Star Trek: Voyager",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=Tv8D9UyegNs",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "wY9NkYGUEyE",
+          "title": "The Spores Turn Kirk Against Spock | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=wY9NkYGUEyE",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "enU_AHC9l04",
+          "title": "Kirk, Spock & the Creature of Janus VI | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=enU_AHC9l04",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "UE-rhcFfOEA",
+          "title": "An Alternate Spock Intercepts Captain Kirk | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=UE-rhcFfOEA",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "HVy7cvMQ59g",
+          "title": "Kirk & Spock Go Undercover as Nazi Officers | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=HVy7cvMQ59g",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "HxQqJbW-ohw",
+          "title": "Kirk Shows Mercy To The Gorn Captain | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=HxQqJbW-ohw",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "KnUqGTNezME",
+          "title": "That's Not Captain Kirk... | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=KnUqGTNezME",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "BsogfjxlDpo",
+          "title": "Captain Kirk Caught in the Salt Vampire's Trap  | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=BsogfjxlDpo",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "0nDIcZ8i7oY",
+          "title": "Star Trek | The Best of Spock",
+          "publisher": "Paramount Plus",
+          "evidence": "https://www.youtube.com/watch?v=0nDIcZ8i7oY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "AusAGjwlql8",
+          "title": "Kirk Escapes the Romulans with Their Own Tech | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=AusAGjwlql8",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "_Fc0irneMHU",
+          "title": "Spock's Heartbreaking Goodbye to Zarabeth | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=_Fc0irneMHU",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "aVAiCX7chTk",
+          "title": "Spock & Bones Fight Roman Gladiators | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=aVAiCX7chTk",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "U3Mc9d5IQGY",
+          "title": "Captain Kirk Proves He Can Handle Any Century | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "evidence": "https://www.youtube.com/watch?v=U3Mc9d5IQGY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "uc4Izg4VxiE",
+          "title": "The Famous Kiss Shared Between Uhura & Kirk | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=uc4Izg4VxiE",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "97j7p3LipUI",
+          "title": "Star Trek: The Next Generation - Fire!",
+          "publisher": "Star Trek",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=97j7p3LipUI",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "LYTthcDCTtE",
+          "title": "One Lifetime Later, Picard Plays the Ressikan Flute | Star Trek: The Next Generation",
+          "publisher": "Star Trek",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=LYTthcDCTtE",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "0iaJK6o1NAQ",
+          "title": "The Bride of Chaotica has Arrived | Star Trek: Voyager",
+          "publisher": "Star Trek",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=0iaJK6o1NAQ",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "S_CJqNi9McE",
+          "title": "Captain Janeway Loves Her Coffee | Star Trek: Voyager",
+          "publisher": "Star Trek",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=S_CJqNi9McE",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "Se9xQnaAa_M",
+          "title": "The Best Crossovers Amongst the Stars | Star Trek: Deep Space Nine & Voyager",
+          "publisher": "Star Trek",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=Se9xQnaAa_M",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "xVXuHZqCB7c",
+          "title": "Spock's Famous Vulcan Salute",
+          "publisher": "Star Trek",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=xVXuHZqCB7c",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "ZbENViWbu3w",
+          "title": "The Infallible Intellect of Mister Spock | Star Trek: The Original Series",
+          "publisher": "Star Trek",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=ZbENViWbu3w",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "vW7DmJYdU2A",
+          "title": "Star Trek: The Next Generation | Picard Helps Data Regain His Confidence (S2, E21)",
+          "publisher": "Paramount Plus",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=vW7DmJYdU2A",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "WAGGEw4TcFY",
+          "title": "Picard’s Ultimate Romulan Checkmate | Star Trek: The Next Generation",
+          "publisher": "Star Trek",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=WAGGEw4TcFY",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic series excerpt"
+        },
+        {
+          "identifier": "KRHAkfoxSFM",
+          "title": "Picard Defends Data's Humanity | Star Trek: The Next Generation",
+          "publisher": "Star Trek",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=KRHAkfoxSFM",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic series excerpt"
+        }
+      ],
+      "provider": "youtube"
+    },
+    {
+      "name": "90s Cartoons",
+      "query": "official-youtube-90s-cartoons",
+      "featured": [
+        {
+          "identifier": "aZG4QPIV5Cw",
+          "title": "Sonic the Hedgehog 101 - Sonic Boom | HD | Full Episode",
+          "publisher": "Sonic The Hedgehog - WildBrain",
+          "evidence": "https://www.youtube.com/watch?v=aZG4QPIV5Cw",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "wwyYk8paeew",
+          "title": "Sonic The Hedgehog | Heads or Tails - Sonic's Nightmare | Cartoons For Kids | Sonic Full Episode",
+          "publisher": "WildBrain Hero Tower",
+          "evidence": "https://www.youtube.com/watch?v=wwyYk8paeew",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "VuXL96q2Tkk",
+          "title": "Adventures of Sonic the Hedgehog 101 - Super Special Sonic Search & Smash Squad | HD | Full Episode",
+          "publisher": "Sonic The Hedgehog - WildBrain",
+          "evidence": "https://www.youtube.com/watch?v=VuXL96q2Tkk",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "Vsh5iWaWiy0",
+          "title": "Sonic The Hedgehog | Secret Scrolls - Sonic Racer | Cartoons For Kids | Sonic Full Episode",
+          "publisher": "WildBrain Hero Tower",
+          "evidence": "https://www.youtube.com/watch?v=Vsh5iWaWiy0",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "yZOweLel1AU",
+          "title": "Musta Been A Beautiful Baby | The Adventures of Sonic The Hedgehog",
+          "publisher": "WildBrain Hero Tower",
+          "evidence": "https://www.youtube.com/watch?v=yZOweLel1AU",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "qrG5A_D6qk4",
+          "title": "Sonic and Sally | The Adventures of Sonic The Hedgehog | Cartoons for Kids",
+          "publisher": "WildBrain Hero Tower",
+          "evidence": "https://www.youtube.com/watch?v=qrG5A_D6qk4",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "x-Z_q-yZ7Ko",
+          "title": "Adventures of Sonic the Hedgehog 103 - Lovesick Sonic | HD | Full Episode",
+          "publisher": "Sonic The Hedgehog - WildBrain",
+          "evidence": "https://www.youtube.com/watch?v=x-Z_q-yZ7Ko",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "WZ0BuEcxdmk",
+          "title": "Adventures of Sonic the Hedgehog 105 - High-Stakes Sonic | HD | Full Episode",
+          "publisher": "Sonic The Hedgehog - WildBrain",
+          "evidence": "https://www.youtube.com/watch?v=WZ0BuEcxdmk",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "jb-eYdaThKU",
+          "title": "Adventures of Sonic the Hedgehog 136 - Robotnik's Rival | HD | Full Episode",
+          "publisher": "Sonic The Hedgehog - WildBrain",
+          "evidence": "https://www.youtube.com/watch?v=jb-eYdaThKU",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "duddEVMb6Qg",
+          "title": "The Adventures of Sonic The Hedgehog Episode 2: Subterranean Sonic",
+          "publisher": "Sonic The Hedgehog - WildBrain",
+          "evidence": "https://www.youtube.com/watch?v=duddEVMb6Qg",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "A8Kahdu63oY",
+          "title": "The Adventures of Sonic The Hedgehog | Trail of the Missing Tails",
+          "publisher": "Sonic The Hedgehog - WildBrain",
+          "evidence": "https://www.youtube.com/watch?v=A8Kahdu63oY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "H67hGgfT_iw",
+          "title": "Pigeon Man | Hey Arnold!",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=H67hGgfT_iw",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "KTeM8bVloME",
+          "title": "Hi, Ruth | Hey Arnold!",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=KTeM8bVloME",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "b7ALgCvv2xY",
+          "title": "Arnold & Grandma Gertie Demand Justice | Hey Arnold",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=b7ALgCvv2xY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "tPOhMQwGzlc",
+          "title": "Hey Arnold! First Episodes 🎬 Top 3 Scenes",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=tPOhMQwGzlc",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "87TYDiU6Z4o",
+          "title": "Urban Legends | Supercut | Hey Arnold!",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=87TYDiU6Z4o",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "Ry3De1WiofE",
+          "title": "‘A Rugrats Chanukah’ Special 🕎 FULL EPISODE in 5 Minutes!",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=Ry3De1WiofE",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "5YrhfDV9Qo8",
+          "title": "BBQ & Fireworks with the Rugrats",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=5YrhfDV9Qo8",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "n1SSW6rECO0",
+          "title": "Rugrats: 10 Moments That Are Classic Angelica",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=n1SSW6rECO0",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "v9ZjPXrdhnE",
+          "title": "Classic Rugrats Moments Marathon! 🦖",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=v9ZjPXrdhnE",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "-AIPQHHK1o8",
+          "title": "Angelica Has Responsibilities | Rugrats",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=-AIPQHHK1o8",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "1jyiCe567jM",
+          "title": "Didi On Super Stumpers | Rugrats",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=1jyiCe567jM",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "u1pc6teZGnw",
+          "title": "ReBoot: The Tearing | Season 1 Episode 1 | Full Episode",
+          "publisher": "Shout! Studios",
+          "evidence": "https://www.youtube.com/watch?v=u1pc6teZGnw",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "a8MZ3vUQCEk",
+          "title": "Sabrina the Animated Series | Full Episodes Compilation Episodes 1-5 | 2 Hours",
+          "publisher": "Sabrina The Teenage Witch - WildBrain",
+          "evidence": "https://www.youtube.com/watch?v=a8MZ3vUQCEk",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "DneI39Yt8Dg",
+          "title": "Hops Home | Full Episode | The Magic School Bus",
+          "publisher": "The Magic School Bus",
+          "evidence": "https://www.youtube.com/watch?v=DneI39Yt8Dg",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "AiV_QIMGiUU",
+          "title": "For Lunch | Full Episode | The Magic School Bus",
+          "publisher": "Scholastic Classic",
+          "evidence": "https://www.youtube.com/watch?v=AiV_QIMGiUU",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "380B52b8ISY",
+          "title": "Gets Eaten | Full Episode | The Magic School Bus",
+          "publisher": "Scholastic Classic",
+          "evidence": "https://www.youtube.com/watch?v=380B52b8ISY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "Zl4jyL3WjhQ",
+          "title": "Gets Lost in Space | Full Episode | The Magic School Bus",
+          "publisher": "Scholastic Classic",
+          "evidence": "https://www.youtube.com/watch?v=Zl4jyL3WjhQ",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "UVUatYPScjw",
+          "title": "Classic Scenes from Rocko's Modern Life: Season 1",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=UVUatYPScjw",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "yVnqNtMl_UY",
+          "title": "Rocko's Modern Life - Clip #1",
+          "publisher": "Shout! Studios",
+          "evidence": "https://www.youtube.com/watch?v=yVnqNtMl_UY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "namndS6fvEs",
+          "title": "Recycle Song | Rocko's Modern Life",
+          "publisher": "Nicktoons",
+          "evidence": "https://www.youtube.com/watch?v=namndS6fvEs",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "vK_4bSDRriY",
+          "title": "Gets Charged | Valentines Day | Full Episode | The Magic School Bus",
+          "publisher": "Scholastic Classic",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=vK_4bSDRriY",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "e1ecQFJi-m8",
+          "title": "Holiday Special | Christmas & Hanukkah | Full Episode | The Magic School Bus",
+          "publisher": "Scholastic Classic",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=e1ecQFJi-m8",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "nZv3ljPuqrI",
+          "title": "In a Pickle | Full Episode | The Magic School Bus",
+          "publisher": "Scholastic Classic",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=nZv3ljPuqrI",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "nJsIde_NCOU",
+          "title": "Ready, Set, Dough | Full Episode | The Magic School Bus",
+          "publisher": "Scholastic Classic",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=nJsIde_NCOU",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "I5nmWtd4mgI",
+          "title": "Adventures of Sonic the Hedgehog 129 - Robotnik, Jr. | HD | Full Episode",
+          "publisher": "Sonic The Hedgehog - WildBrain",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=I5nmWtd4mgI",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "bQL_1CnYNPY",
+          "title": "Adventures of Sonic the Hedgehog 114 - The Robotnik Express | HD | Full Episode",
+          "publisher": "Sonic The Hedgehog - WildBrain",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=bQL_1CnYNPY",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "qot9jTOLJOs",
+          "title": "Arnold Loves Helga  | Hey Arnold",
+          "publisher": "Nicktoons",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=qot9jTOLJOs",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "vTjiLvZTp-c",
+          "title": "Romeo and Juliet | Hey Arnold!",
+          "publisher": "Nicktoons",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=vTjiLvZTp-c",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "Gd9q7DYI6Ik",
+          "title": "Helga Takes Over the Opera | Hey Arnold!",
+          "publisher": "Nicktoons",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=Gd9q7DYI6Ik",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic cartoon excerpt"
+        },
+        {
+          "identifier": "SUGsdwi7Dgc",
+          "title": "Inside Ralphie | Full Episode | The Magic School Bus",
+          "publisher": "Scholastic Classic",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=SUGsdwi7Dgc",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic cartoon / episode"
+        },
+        {
+          "identifier": "7OsYdNn4WZM",
+          "title": "Spins a Web | Halloween Full Episode | The Magic School Bus",
+          "publisher": "Scholastic Classic",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=7OsYdNn4WZM",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Classic cartoon / episode"
+        }
+      ],
+      "provider": "youtube"
+    },
+    {
+      "name": "Nirvana / Kurt Cobain",
+      "query": "official-youtube-nirvana",
+      "featured": [
+        {
+          "identifier": "PvwqSMRtoSI",
+          "title": "Nirvana - Aneurysm (Live at Reading 1992)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=PvwqSMRtoSI",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1992
+        },
+        {
+          "identifier": "NJqQf5DObtY",
+          "title": "Nirvana - Come As You Are (Live at Reading 1992)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=NJqQf5DObtY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1992
+        },
+        {
+          "identifier": "0oBHEvYAJnY",
+          "title": "Nirvana - D-7 (Live at Reading 1992)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=0oBHEvYAJnY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1992
+        },
+        {
+          "identifier": "QWrW0j6uOIU",
+          "title": "Nirvana - On A Plain (Live at Reading 1992)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=QWrW0j6uOIU",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1992
+        },
+        {
+          "identifier": "lxNYAe85L20",
+          "title": "Nirvana - Spank Thru (Live at Reading 1992)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=lxNYAe85L20",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1992
+        },
+        {
+          "identifier": "D742dNm1f8Q",
+          "title": "Nirvana - In Bloom (Live at Reading 1992)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=D742dNm1f8Q",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1992
+        },
+        {
+          "identifier": "wlVdPl-oEmg",
+          "title": "Nirvana - Tourette's (Live at Reading 1992)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=wlVdPl-oEmg",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1992
+        },
+        {
+          "identifier": "YleoyKFfHaY",
+          "title": "Nirvana - About A Girl (Live at Reading 1992)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=YleoyKFfHaY",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1992
+        },
+        {
+          "identifier": "Fa30bdEXNeM",
+          "title": "Nirvana - School (Live At Reading 1992) (Official Music Video)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=Fa30bdEXNeM",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1992
+        },
+        {
+          "identifier": "m0drC8qVMRk",
+          "title": "Nirvana - All Apologies (Live at Reading 1992)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=m0drC8qVMRk",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1992
+        },
+        {
+          "identifier": "C-r9tuPrZK4",
+          "title": "Nirvana - Negative Creep (Live at Reading 1992) (Official Music Video)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=C-r9tuPrZK4",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1992
+        },
+        {
+          "identifier": "OgeR2oqZGTs",
+          "title": "Nirvana - The Man Who Sold The World (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=OgeR2oqZGTs",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "_24pJQUj7zg",
+          "title": "Nirvana - About A Girl (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=_24pJQUj7zg",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "z9LiPuVRyU8",
+          "title": "Nirvana - Come As You Are (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=z9LiPuVRyU8",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "ZXZknkAJdAs",
+          "title": "Nirvana - The Man Who Sold The World (Live On MTV Unplugged, 1993 / Rehearsal)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=ZXZknkAJdAs",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "d4LdUQzCPPM",
+          "title": "Nirvana - Lake Of Fire (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=d4LdUQzCPPM",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "1YhR5UfaAzM",
+          "title": "Nirvana - Something In The Way (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=1YhR5UfaAzM",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "pkcJEvMcnEg",
+          "title": "Nirvana - Lithium (Official Music Video)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=pkcJEvMcnEg",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video"
+        },
+        {
+          "identifier": "vabnZ9-ex7o",
+          "title": "Nirvana - Come As You Are (Official Music Video)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=vabnZ9-ex7o",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video"
+        },
+        {
+          "identifier": "PbgKEjNBHqM",
+          "title": "Nirvana - In Bloom (Official Music Video)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=PbgKEjNBHqM",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video"
+        },
+        {
+          "identifier": "UThKn_TmfmM",
+          "title": "Nirvana - Heart-Shaped Box (Director's Cut)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=UThKn_TmfmM",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video"
+        },
+        {
+          "identifier": "tGc8jL4dzao",
+          "title": "Nirvana - Breed (Live At The Paramount/1991)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=tGc8jL4dzao",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1991
+        },
+        {
+          "identifier": "zucJHYwi2Uc",
+          "title": "Nirvana - Smells Like Teen Spirit (Live At The Paramount, Seattle / 1991)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=zucJHYwi2Uc",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1991
+        },
+        {
+          "identifier": "aIr_IXXLZ8Q",
+          "title": "Nirvana - Aneurysm (Live At The Paramount, Seattle / 1991)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=aIr_IXXLZ8Q",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1991
+        },
+        {
+          "identifier": "DeoWhvsyOZ8",
+          "title": "Nirvana - School (Live At The Paramount, Seattle / 1991)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=DeoWhvsyOZ8",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1991
+        },
+        {
+          "identifier": "ly1lWkRwm6g",
+          "title": "Nirvana - Rape Me (Live At The Paramount, Seattle / 1991)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=ly1lWkRwm6g",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1991
+        },
+        {
+          "identifier": "KCQw_eD0e3U",
+          "title": "Nirvana - On A Plain (Live At The Paramount, Seattle / 1991)",
+          "publisher": "Nirvana",
+          "evidence": "https://www.youtube.com/watch?v=KCQw_eD0e3U",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Vintage performance / music video",
+          "year": 1991
+        },
+        {
+          "identifier": "hJtm9HomKdE",
+          "title": "Kurt Cobain Talks Music Videos, His Stomach & Frances Bean | MTV News",
+          "publisher": "MTV",
+          "evidence": "https://www.youtube.com/watch?v=hJtm9HomKdE",
+          "provider": "youtube",
+          "seed": true,
+          "rightsNote": "Official publisher's YouTube release; availability may vary",
+          "kind": "Archival interview"
+        },
+        {
+          "identifier": "4dcIPGzxsl8",
+          "title": "Nirvana - Pennyroyal Tea (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=4dcIPGzxsl8",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "80B_yiN2FH8",
+          "title": "Nirvana - On A Plain (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=80B_yiN2FH8",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "iz3tmYDl6XI",
+          "title": "Nirvana - The Man Who Sold The World (Live And Loud, Seattle / 1993)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=iz3tmYDl6XI",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "xdTa6BiGXO0",
+          "title": "Nirvana - Breed (Live And Loud, Seattle / 1993)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=xdTa6BiGXO0",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "KWbXFlH9cQs",
+          "title": "Nirvana - Come As You Are (Live And Loud, Seattle / 1993)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=KWbXFlH9cQs",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "92fK3K8nagk",
+          "title": "Nirvana - Heart-Shaped Box (Live And Loud, Seattle / 1993)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=92fK3K8nagk",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "aattgr1wFcU",
+          "title": "Nirvana - School (Live And Loud, Seattle / 1993)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=aattgr1wFcU",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "hEMm7gxBYSc",
+          "title": "Nirvana - Where Did You Sleep Last Night (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=hEMm7gxBYSc",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "Sj8UbmdV7bk",
+          "title": "Nirvana - Plateau (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=Sj8UbmdV7bk",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "T5LtSKKr7oY",
+          "title": "Nirvana - Oh Me (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=T5LtSKKr7oY",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "3H0NHHKBemg",
+          "title": "Nirvana - Polly (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=3H0NHHKBemg",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        },
+        {
+          "identifier": "hTWKbfoikeg",
+          "title": "Nirvana - Smells Like Teen Spirit (Official Music Video)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=hTWKbfoikeg",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video"
+        },
+        {
+          "identifier": "QECJ9pCyhns",
+          "title": "Nirvana - Sliver (Official Music Video)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=QECJ9pCyhns",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video"
+        },
+        {
+          "identifier": "-BsB8A3Todo",
+          "title": "Nirvana - All Apologies (Live On MTV Unplugged, 1993 / Unedited)",
+          "publisher": "Nirvana",
+          "provider": "youtube",
+          "evidence": "https://www.youtube.com/watch?v=-BsB8A3Todo",
+          "rightsNote": "Official publisher YouTube release; availability may vary",
+          "seed": true,
+          "kind": "Vintage performance / music video",
+          "year": 1993
+        }
+      ],
+      "provider": "youtube"
     }
   ],
   "remoteConfigUrl": "https://alihart-writes.github.io/archive-relay/settings.json",
-  "catalogVersion": 6
+  "catalogVersion": 9
 }
