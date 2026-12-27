@@ -42,18 +42,20 @@ def generate():
     build = format_datetime(datetime.fromisoformat(date).replace(tzinfo=timezone.utc), usegmt=True) if date else None
     for c in config['channels']:
         name = c['name']
+        display = c.get('displayName', name)
+        label = (c['channelNumber']+' - '+display) if c.get('channelNumber') else display
         key = c.get('channelSlug') or slug(name)
         if c.get('feedUrl') and c.get('arenaSlug'):
-            sub(group, 'outline', text=name, title='Archive Relay — '+name, type='rss', xmlUrl=c['feedUrl'], htmlUrl=SITE+'?channel='+quote(key))
+            sub(group, 'outline', text=label, title='Archive Relay — '+label, type='rss', xmlUrl=c['feedUrl'], htmlUrl=SITE+'?channel='+quote(key))
             print(f'{name}: external RSS source; total unverified')
             continue
         filename = f'rss-{key}.xml'
         page = SITE + '?channel=' + quote(key)
         feed = ET.Element('rss', version='2.0')
         channel = sub(feed, 'channel')
-        sub(channel, 'title', f'Archive Relay — {name}')
+        sub(channel, 'title', f'Archive Relay — {label}')
         sub(channel, 'link', page)
-        sub(channel, 'description', f'Archival moving images in the {name} channel. Archive-listed MP4 records and publisher playback links; file availability and rights may vary.')
+        sub(channel, 'description', f'Archival moving images in the {display} channel. Archive-listed MP4 records and publisher playback links; file availability and rights may vary.')
         sub(channel, 'language', 'en')
         if build:
             sub(channel, 'lastBuildDate', build)
@@ -83,7 +85,7 @@ def generate():
                 parts.append(f'<p>{escape(p["rightsNote"])}</p>')
             sub(item, 'description', ''.join(parts))
         save(feed, ROOT/filename)
-        sub(group, 'outline', text=name, title='Archive Relay — '+name, type='rss', xmlUrl=SITE+filename, htmlUrl=page)
+        sub(group, 'outline', text=label, title='Archive Relay — '+label, type='rss', xmlUrl=SITE+filename, htmlUrl=page)
         print(f'{filename}: {len(featured)} entries')
         count += len(featured)
     save(opml, ROOT/'archive-relay-feeds.opml')

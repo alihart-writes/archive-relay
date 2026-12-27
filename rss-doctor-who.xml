@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
-    <title>Archive Relay — Doctor Who</title>
+    <title>Archive Relay — 306 - Mad Man In A Box | Doctor Who</title>
     <link>https://alihart-writes.github.io/archive-relay/?channel=doctor-who</link>
-    <description>Archival moving images in the Doctor Who channel. Archive-listed MP4 records and publisher playback links; file availability and rights may vary.</description>
+    <description>Archival moving images in the Mad Man In A Box | Doctor Who channel. Archive-listed MP4 records and publisher playback links; file availability and rights may vary.</description>
     <language>en</language>
     <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://alihart-writes.github.io/archive-relay/rss-doctor-who.xml" rel="self" type="application/rss+xml" />
