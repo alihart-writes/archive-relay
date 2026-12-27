@@ -42,7 +42,11 @@ def generate():
     build = format_datetime(datetime.fromisoformat(date).replace(tzinfo=timezone.utc), usegmt=True) if date else None
     for c in config['channels']:
         name = c['name']
-        key = slug(name)
+        key = c.get('channelSlug') or slug(name)
+        if c.get('feedUrl') and c.get('arenaSlug'):
+            sub(group, 'outline', text=name, title='Archive Relay — '+name, type='rss', xmlUrl=c['feedUrl'], htmlUrl=SITE+'?channel='+quote(key))
+            print(f'{name}: external RSS source; total unverified')
+            continue
         filename = f'rss-{key}.xml'
         page = SITE + '?channel=' + quote(key)
         feed = ET.Element('rss', version='2.0')

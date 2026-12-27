@@ -17,6 +17,7 @@
       <outline text="Star Trek" title="Archive Relay — Star Trek" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-star-trek.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=star-trek" />
       <outline text="90s Cartoons" title="Archive Relay — 90s Cartoons" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-90s-cartoons.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=90s-cartoons" />
       <outline text="Nirvana / Kurt Cobain" title="Archive Relay — Nirvana / Kurt Cobain" type="rss" xmlUrl="https://alihart-writes.github.io/archive-relay/rss-nirvana-kurt-cobain.xml" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=nirvana-kurt-cobain" />
+      <outline text="Bisan Ouda / Wizard_Bisan1" title="Archive Relay — Bisan Ouda / Wizard_Bisan1" type="rss" xmlUrl="https://www.are.na/autonomousarchive-ytveqyyhfmm/bisan-ouda-wizard_bisan1-archive-press/feed/rss" htmlUrl="https://alihart-writes.github.io/archive-relay/?channel=bisan-ouda-wizard-bisan1" />
     </outline>
   </body>
 </opml>

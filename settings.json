@@ -13237,10 +13237,23 @@
         "playbackOnly": 46,
         "unresolved": 5
       }
+    },
+    {
+      "name": "Bisan Ouda / Wizard_Bisan1",
+      "query": "external-are-na-bisan-ouda",
+      "provider": "arena",
+      "arenaSlug": "bisan-ouda-wizard_bisan1-archive-press",
+      "sourceUrl": "https://www.are.na/autonomousarchive-ytveqyyhfmm/bisan-ouda-wizard_bisan1-archive-press",
+      "feedUrl": "https://www.are.na/autonomousarchive-ytveqyyhfmm/bisan-ouda-wizard_bisan1-archive-press/feed/rss",
+      "channelSlug": "bisan-ouda-wizard-bisan1",
+      "snapshotUrl": "bisan-ouda-snapshot.json",
+      "featured": [],
+      "researchLeads": [],
+      "catalogStatus": "live external source; total unverified"
     }
   ],
   "remoteConfigUrl": "https://alihart-writes.github.io/archive-relay/settings.json",
-  "catalogVersion": 10,
+  "catalogVersion": 11,
   "catalogUpdated": "2026-12-20",
   "catalogTotals": {
     "records": 931,
